@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About · Vishal Singh — ML & Scientific Computing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page="about">
+
+  <!-- HAMBURGER (mobile) -->
+  <button class="hbg" id="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="ovl" id="ovl"></div>
+
+  <!-- ═══════════ TWEAKS PANEL ═══════════ -->
+  <div class="tw-panel" id="twPanel" role="dialog" aria-label="Tweaks">
+    <div class="tw-hd" id="twHd">
+      <div class="tw-hd-l">
+        <span class="tw-hd-dot"></span>
+        <span class="tw-hd-ttl">Tweaks · About</span>
+      </div>
+      <button class="tw-hd-x" id="twClose" aria-label="Close">✕</button>
+    </div>
+    <div class="tw-body">
+      <div class="tw-sec">
+        <div class="tw-sec-ttl">Layout</div>
+        <div class="tw-row">
+          <label class="tw-lbl">Highlights position</label>
+          <div class="tw-seg" data-tw="layout">
+            <button data-v="right">Right</button>
+            <button data-v="left">Left</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tw-sec">
+        <div class="tw-sec-ttl">Accent color</div>
+        <div class="tw-row">
+          <div class="tw-swatches" data-tw="accent">
+            <button class="tw-sw" data-v="cy" style="background:oklch(0.78 0.13 200);color:oklch(0.78 0.13 200);"
+              aria-label="Cyan"></button>
+            <button class="tw-sw" data-v="mg" style="background:oklch(0.72 0.16 350);color:oklch(0.72 0.16 350);"
+              aria-label="Magenta"></button>
+            <button class="tw-sw" data-v="vt" style="background:oklch(0.7 0.14 290);color:oklch(0.7 0.14 290);"
+              aria-label="Violet"></button>
+            <button class="tw-sw" data-v="gn" style="background:oklch(0.78 0.16 155);color:oklch(0.78 0.16 155);"
+              aria-label="Green"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tw-sec">
+        <div class="tw-sec-ttl">Bio treatment</div>
+        <div class="tw-row">
+          <label class="tw-lbl">Style</label>
+          <div class="tw-seg" data-tw="bio">
+            <button data-v="rule">Rule</button>
+            <button data-v="plain">Plain</button>
+            <button data-v="quote">Quote</button>
+          </div>
+        </div>
+        <div class="tw-row">
+          <div class="tw-toggle" data-tw="tags" role="switch" tabindex="0">
+            <span class="tw-tg-lbl">Show focus tags</span>
+            <span class="tw-tg-sw"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tw-sec">
+        <div class="tw-sec-ttl">Highlights</div>
+        <div class="tw-row">
+          <label class="tw-lbl">Card style</label>
+          <div class="tw-seg" data-tw="hlStyle">
+            <button data-v="cards">Cards</button>
+            <button data-v="minimal">Minimal</button>
+            <button data-v="numbered">Numbered</button>
+          </div>
+        </div>
+        <div class="tw-row">
+          <label class="tw-lbl">Section title</label>
+          <input class="tw-input" id="twHlTitle" type="text" maxlength="40" />
+        </div>
+      </div>
+    </div>
+    <div class="tw-hint"><i class="fas fa-arrows-up-down-left-right"></i>Drag header to reposition</div>
+  </div>
+
+  <!-- ═══════════ SIDEBAR ═══════════ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-hd">
+      <a class="sb-mark" href="index.html">PORTFOLIO</a>
+      <a class="sb-name" href="index.html">VISHAL<span>SINGH</span></a>
+      <div class="sb-role">ML & SCIENTIFIC COMPUTING</div>
+    </div>
+    <nav class="sb-nav">
+      <div class="nav-section">— Navigation</div>
+      <a class="nav-item" href="index.html"><span class="ni-num">01</span><i
+          class="ni-icon fas fa-circle-dot"></i>Home</a>
+      <a class="nav-item active" href="about.html" aria-current="page"><span class="ni-num">02</span><i class="ni-icon fas fa-user"></i>About
+      </a>
+      <a class="nav-item" href="education.html"><span class="ni-num">03</span><i
+          class="ni-icon fas fa-graduation-cap"></i>Education</a>
+      <a class="nav-item" href="experience.html"><span class="ni-num">04</span><i
+          class="ni-icon fas fa-briefcase"></i>Experience</a>
+      <a class="nav-item" href="research.html"><span class="ni-num">05</span><i
+          class="ni-icon fas fa-flask"></i>Research</a>
+      <a class="nav-item" href="projects.html"><span class="ni-num">06</span><i
+          class="ni-icon fas fa-cube"></i>Projects</a>
+      <a class="nav-item" href="achievements.html"><span class="ni-num">07</span><i
+          class="ni-icon fas fa-trophy"></i>Achievements</a>
+      <a class="nav-item" href="certifications.html"><span class="ni-num">08</span><i
+          class="ni-icon fas fa-certificate"></i>Credentials</a>
+      <a class="nav-item" href="contact.html"><span class="ni-num">09</span><i
+          class="ni-icon fas fa-paper-plane"></i>Contact</a>
+    </nav>
+    <div class="sb-ft">
+      <div class="sb-soc">
+        <a href="https://github.com/vsingh10" class="soc" target="_blank" aria-label="GitHub"><i
+            class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/vishal-singh10/" class="soc" target="_blank" aria-label="LinkedIn"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&hl=en" class="soc" target="_blank"
+          aria-label="Scholar"><i class="fas fa-graduation-cap"></i></a>
+        <a href="mailto:vishalsinghforcv@email.com" class="soc" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="sb-status">
+        <div class="sdot"></div>OPEN TO OPPORTUNITIES
+      </div>
+    </div>
+  </aside>
+
+  <!-- ═══════════ STAGE ═══════════ -->
+  <div class="stage">
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <span class="tb-label">// SECTION PROGRESS</span>
+      <div class="tb-track">
+        <div class="tb-fill" id="tb-fill" style="width:22.22%"></div>
+      </div>
+      <span class="tb-pct" id="tb-pct">02 / 09</span>
+    </div>
+
+    <div class="content">
+
+      <!-- ═════ ABOUT ═════ -->
+      <section class="page active" id="pg-about">
+        <div class="page-inner">
+          <header class="pg-head fade f1">
+            <div class="pg-eyebrow">02 / About</div>
+            <h2 class="pg-title">A mechanical engineer turned <em>ML researcher.</em></h2>
+            <p class="pg-sub">I started with continuum mechanics and ended up training neural networks to solve PDEs.
+              The bridge between physics and data is where I'm most at home.</p>
+          </header>
+
+          <div class="split about-split fade f2" id="aboutSplit">
+            <div class="about-main">
+              <p class="about-bio" id="aboutBio">
+                B.E. in Mechanical Engineering from <a href="https://www.thapar.edu/" target="_blank">Thapar
+                  Institute of Engineering and Technology</a> (CGPA <strong>9.00/10</strong>), now Scientific ML Intern
+                at <strong>NMCAD Lab, IISc
+                  Bengaluru</strong>. My research applies deep learning to aerospace, biomedical, and optimization
+                problems — and I'm equally at home pushing a paper through review or shipping a Streamlit app for
+                clinicians.
+              </p>
+              <div class="focus-tags" id="focusTags">
+                <span class="ftag">Scientific ML</span>
+                <span class="ftag">Physics-Informed NNs</span>
+                <span class="ftag">Neural Operators</span>
+                <span class="ftag">ML for Healthcare</span>
+                <span class="ftag">ML for Finance</span>
+                <span class="ftag">Optimization</span>
+                <span class="ftag">Generative AI</span>
+              </div>
+
+              <div class="about-illus-row">
+                <div class="illus illus-corners about-illus" id="illus-about">
+                  <span class="ic1"></span><span class="ic2"></span>
+                  <div class="illus-meta"><span>UNIT.CELL</span><span>· 0×A1</span></div>
+                </div>
+                <div class="illus illus-corners about-illus" id="illus-about-pinn">
+                  <span class="ic1"></span><span class="ic2"></span>
+                  <div class="illus-meta"><span>PINN.FIELD</span><span>· u(x,t)</span></div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="about-aside" id="aboutAside">
+              <div class="section-mini-head" id="hlTitle">Recent Highlights</div>
+              <div class="hl-stack" id="hlStack">
+                <div class="hl-card">
+                  <div class="hl-dot"><i class="fas fa-graduation-cap"></i></div>
+                  <div>
+                    <h4>I4AM, IISc Bengaluru, 2026</h4>
+                    <p>Presented paper on optimization of re-entrant auxetic structures using neural network based
+                      optimization algorithm</p>
+                  </div>
+                </div>
+                <div class="hl-card">
+                  <div class="hl-dot"><i class="fas fa-graduation-cap"></i></div>
+                  <div>
+                    <h4>Data Scientist @ SBX Corp., Japan</h4>
+                    <p>Got a full-time offer from SBX Corp., Japan. Working on LLMs for healthcare applications.</p>
+                  </div>
+                </div>
+                <div class="hl-card">
+                  <div class="hl-dot"><i class="fas fa-graduation-cap"></i></div>
+                  <div>
+                    <h4>B.E. Graduation</h4>
+                    <p>Graduated with a B.E. in Mechanical Engineering, from Thapar Institute of Engineering and
+                      Technology — top 10% with CGPA 9.00.</p>
+                  </div>
+                </div>
+                <div class="hl-card">
+                  <div class="hl-dot"><i class="fas fa-file-lines"></i></div>
+                  <div>
+                    <h4>MSML 2025 · Naples</h4>
+                    <p>Presented paper on optimization of anti-tetrachiral auxtic structure using a neural network based
+                      optimization algorithm</p>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- TECH STACK — categorized cards (no bars) -->
+          <div style="margin-top:4rem;" class="fade f3">
+            <div class="section-mini-head">Tech Stack</div>
+            <div class="stack-grid">
+              <div class="stack-card">
+                <div class="sc-head"><span class="sc-name">Languages</span><i class="sc-icon fas fa-code"></i></div>
+                <div class="sc-list">
+                  <span>Python</span><span>Julia</span><span>MATLAB</span><span>LaTeX</span><span>SQL</span>
+                </div>
+              </div>
+              <div class="stack-card">
+                <div class="sc-head"><span class="sc-name">LLM Tools & Frameworks</span><i
+                    class="sc-icon fas fa-robot"></i></div>
+                <div class="sc-list">
+                  <span>LangChain</span><span>DSPy</span><span>Unsloth</span><span>Hugging Face</span><span>Phoenix
+                    Arize</span><span>MLflow</span><span>Langfuse</span>
+                </div>
+              </div>
+              <div class="stack-card">
+                <div class="sc-head"><span class="sc-name">Frameworks</span><i class="sc-icon fas fa-layer-group"></i>
+                </div>
+                <div class="sc-list">
+                  <span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>OpenCV</span><span>Streamlit</span>
+                </div>
+              </div>
+              <div class="stack-card">
+                <div class="sc-head"><span class="sc-name">Developer Tools</span><i class="sc-icon fas fa-terminal"></i>
+                </div>
+                <div class="sc-list">
+                  <span>Git</span><span>VS Code</span><span>Google Colab</span><span>Jupyter
+                    Notebook</span><span>Docker</span>
+                </div>
+              </div>
+              <div class="stack-card">
+                <div class="sc-head"><span class="sc-name">Libraries</span><i class="sc-icon fas fa-cubes-stacked"></i>
+                </div>
+                <div class="sc-list">
+                  <span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span><span>Matplotlib</span><span>Seaborn</span><span>PySINDy</span>
+                </div>
+              </div>
+              <div class="stack-card">
+                <div class="sc-head"><span class="sc-name">Softwares</span><i class="sc-icon fas fa-desktop"></i></div>
+                <div class="sc-list">
+                  <span>PowerBI</span><span>Microsoft Excel</span><span>Creo
+                    Parametric</span><span>Ansys</span><span>AutoCAD</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /content -->
+  </div><!-- /stage -->
+
+  <script src="illustrations.js?v=2"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

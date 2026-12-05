@@ -17,37 +17,18 @@
     mountIllus('illus-certifications', 'certifications');
     mountIllus('illus-contact', 'contact');
 
-    /* ═════════ Page router ═════════ */
-    const pageOrder = ['hero', 'about', 'education', 'experience', 'research', 'projects', 'achievements', 'certifications', 'contact'];
-    const pages = {};
-    document.querySelectorAll('.page').forEach(p => pages[p.id.replace('pg-', '')] = p);
-    let current = 'hero';
-
-    function updateProgress(i) {
-      document.getElementById('tb-fill').style.width = ((i + 1) / pageOrder.length * 100) + '%';
-      document.getElementById('tb-pct').textContent = String(i + 1).padStart(2, '0') + ' / ' + String(pageOrder.length).padStart(2, '0');
-    }
+    /* ═════════ Pages (one HTML file per section) ═════════ */
+    const PAGE_FILES = {
+      hero: 'index.html', about: 'about.html', education: 'education.html',
+      experience: 'experience.html', research: 'research.html', projects: 'projects.html',
+      achievements: 'achievements.html', certifications: 'certifications.html', contact: 'contact.html'
+    };
+    const pageOrder = Object.keys(PAGE_FILES);
+    const current = document.body.dataset.page || 'hero';
 
     function goTo(name) {
-      if (!pages[name] || name === current) return;
-      pages[current].classList.remove('active');
-      pages[name].classList.add('active');
-      pages[name].scrollTop = 0;
-
-      // retrigger fade-in
-      pages[name].querySelectorAll('.fade').forEach(el => {
-        el.style.animation = 'none'; void el.offsetWidth; el.style.animation = '';
-      });
-
-      current = name;
-      document.querySelectorAll('.nav-item').forEach(n => n.classList.toggle('active', n.dataset.page === name));
-      updateProgress(pageOrder.indexOf(name));
-
-      if (document.getElementById('sidebar').classList.contains('open')) toggleSB();
+      if (PAGE_FILES[name] && name !== current) window.location.href = PAGE_FILES[name];
     }
-    document.querySelectorAll('[data-page]').forEach(el =>
-      el.addEventListener('click', () => goTo(el.dataset.page))
-    );
 
     /* ═════════ Typed role ═════════ */
     const roles = [
@@ -59,6 +40,7 @@
     const roleEl = document.getElementById('typedRole');
     let ri = 0, ci = 0, del = false;
     function type() {
+      if (!roleEl) return;
       const c = roles[ri];
       if (!del) { roleEl.textContent = c.slice(0, ci + 1); ci++; if (ci === c.length) { del = true; setTimeout(type, 1900); return; } }
       else { roleEl.textContent = c.slice(0, ci - 1); ci--; if (ci === 0) { del = false; ri = (ri + 1) % roles.length; } }
@@ -71,19 +53,19 @@
       document.querySelectorAll('.exp-tab').forEach(x => x.classList.remove('on'));
       document.querySelectorAll('.exp-detail').forEach(x => x.classList.remove('on'));
       t.classList.add('on');
-      document.getElementById(t.dataset.exp).classList.add('on');
+      document.getElementById(t.dataset.exp)?.classList.add('on');
     }));
     document.querySelectorAll('.etab').forEach(t => t.addEventListener('click', () => {
       document.querySelectorAll('.etab').forEach(x => x.classList.remove('on'));
       document.querySelectorAll('.etab-c').forEach(x => x.classList.remove('on'));
       t.classList.add('on');
-      document.getElementById('etab-' + t.dataset.etab).classList.add('on');
+      document.getElementById('etab-' + t.dataset.etab)?.classList.add('on');
     }));
     document.querySelectorAll('.rtab').forEach(t => t.addEventListener('click', () => {
       document.querySelectorAll('.rtab').forEach(x => x.classList.remove('on'));
       document.querySelectorAll('.rtab-c').forEach(x => x.classList.remove('on'));
       t.classList.add('on');
-      document.getElementById(t.dataset.rtab).classList.add('on');
+      document.getElementById(t.dataset.rtab)?.classList.add('on');
     }));
 
     /* ═════════ Sidebar mobile ═════════ */
@@ -91,10 +73,14 @@
       sidebar = document.getElementById('sidebar'),
       ovl = document.getElementById('ovl');
     function toggleSB() { hbg.classList.toggle('open'); sidebar.classList.toggle('open'); ovl.classList.toggle('on'); }
+    sidebar.querySelectorAll('a.nav-item').forEach(a => a.addEventListener('click', () => {
+      if (sidebar.classList.contains('open')) toggleSB();
+    }));
     hbg.addEventListener('click', toggleSB);
     ovl.addEventListener('click', toggleSB);
 
-    /* ═════════ TWEAKS ═════════ */
+    /* ═════════ TWEAKS (About page only) ═════════ */
+    if (document.getElementById('twPanel')) {
     const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
       "layout": "right",
       "accent": "gn",
@@ -198,8 +184,6 @@
     const twClose = document.getElementById('twClose');
     function showTweaks() {
       twPanel.classList.add('on');
-      // jump to about page so the user sees the effect
-      if (typeof goTo === 'function' && current !== 'about') goTo('about');
     }
     function hideTweaks() {
       twPanel.classList.remove('on');
@@ -237,10 +221,12 @@
 
     applyTweaks();
     try { window.parent.postMessage({ type: '__edit_mode_available' }, '*'); } catch (_) { }
+    } // end tweaks
 
     /* ═════════ Keyboard nav ═════════ */
     document.addEventListener('keydown', e => {
       const i = pageOrder.indexOf(current);
+      if (e.target.closest('input, textarea, select, [contenteditable]')) return;
       if (e.key === 'ArrowRight' && i < pageOrder.length - 1) goTo(pageOrder[i + 1]);
       if (e.key === 'ArrowLeft' && i > 0) goTo(pageOrder[i - 1]);
     });

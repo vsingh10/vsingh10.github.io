@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects · Vishal Singh — ML & Scientific Computing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page="projects">
+
+  <!-- HAMBURGER (mobile) -->
+  <button class="hbg" id="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="ovl" id="ovl"></div>
+
+  <!-- ═══════════ SIDEBAR ═══════════ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-hd">
+      <a class="sb-mark" href="index.html">PORTFOLIO</a>
+      <a class="sb-name" href="index.html">VISHAL<span>SINGH</span></a>
+      <div class="sb-role">ML & SCIENTIFIC COMPUTING</div>
+    </div>
+    <nav class="sb-nav">
+      <div class="nav-section">— Navigation</div>
+      <a class="nav-item" href="index.html"><span class="ni-num">01</span><i
+          class="ni-icon fas fa-circle-dot"></i>Home</a>
+      <a class="nav-item" href="about.html"><span class="ni-num">02</span><i class="ni-icon fas fa-user"></i>About
+      </a>
+      <a class="nav-item" href="education.html"><span class="ni-num">03</span><i
+          class="ni-icon fas fa-graduation-cap"></i>Education</a>
+      <a class="nav-item" href="experience.html"><span class="ni-num">04</span><i
+          class="ni-icon fas fa-briefcase"></i>Experience</a>
+      <a class="nav-item" href="research.html"><span class="ni-num">05</span><i
+          class="ni-icon fas fa-flask"></i>Research</a>
+      <a class="nav-item active" href="projects.html" aria-current="page"><span class="ni-num">06</span><i
+          class="ni-icon fas fa-cube"></i>Projects</a>
+      <a class="nav-item" href="achievements.html"><span class="ni-num">07</span><i
+          class="ni-icon fas fa-trophy"></i>Achievements</a>
+      <a class="nav-item" href="certifications.html"><span class="ni-num">08</span><i
+          class="ni-icon fas fa-certificate"></i>Credentials</a>
+      <a class="nav-item" href="contact.html"><span class="ni-num">09</span><i
+          class="ni-icon fas fa-paper-plane"></i>Contact</a>
+    </nav>
+    <div class="sb-ft">
+      <div class="sb-soc">
+        <a href="https://github.com/vsingh10" class="soc" target="_blank" aria-label="GitHub"><i
+            class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/vishal-singh10/" class="soc" target="_blank" aria-label="LinkedIn"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&hl=en" class="soc" target="_blank"
+          aria-label="Scholar"><i class="fas fa-graduation-cap"></i></a>
+        <a href="mailto:vishalsinghforcv@email.com" class="soc" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="sb-status">
+        <div class="sdot"></div>OPEN TO OPPORTUNITIES
+      </div>
+    </div>
+  </aside>
+
+  <!-- ═══════════ STAGE ═══════════ -->
+  <div class="stage">
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <span class="tb-label">// SECTION PROGRESS</span>
+      <div class="tb-track">
+        <div class="tb-fill" id="tb-fill" style="width:66.67%"></div>
+      </div>
+      <span class="tb-pct" id="tb-pct">06 / 09</span>
+    </div>
+
+    <div class="content">
+
+      <!-- ═════ PROJECTS ═════ -->
+      <section class="page active" id="pg-projects">
+        <div class="page-inner">
+          <header class="pg-head fade f1">
+            <div class="pg-eyebrow">05 / Projects</div>
+            <h2 class="pg-title">Things I built and <em>actually shipped.</em></h2>
+            <p class="pg-sub">Mostly research-adjacent — surrogate models, ML web apps, a robot. The kind of code that
+              touches real users or real physics.</p>
+          </header>
+
+          <div class="proj-grid fade f2">
+            <div class="proj-card">
+              <div class="pimg">
+                <div class="pimg-stripes"></div>
+                <div class="pimg-label">STREAMLIT · LR</div>
+                <div class="pimg-icon"><i class="fas fa-stethoscope"></i></div>
+              </div>
+              <div class="pbody">
+                <h3 class="ptitle">Breast Cancer Prediction Web App</h3>
+                <p class="pdesc">Streamlit app reaching 97% accuracy on diagnostic data — logistic regression,
+                  radar-chart visualisation, modular deployment.</p>
+                <div class="pchips"><span class="pchip">Python</span><span class="pchip">scikit-learn</span><span
+                    class="pchip">Streamlit</span></div>
+                <a href="https://breastcancerpredictapp.streamlit.app/" class="plink" target="_blank">Live App <i
+                    class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="proj-card">
+              <div class="pimg">
+                <div class="pimg-stripes"></div>
+                <div class="pimg-label">RAG · CHATBOT</div>
+                <div class="pimg-icon"><i class="fas fa-comments"></i></div>
+              </div>
+              <div class="pbody">
+                <h3 class="ptitle">Jupiter Chatbot</h3>
+                <p class="pdesc">A retrieval-augmented assistant for Jupiter.Money that answers questions grounded in
+                  their official services and policies.</p>
+                <div class="pchips"><span class="pchip">RAG</span><span class="pchip">LangChain</span><span
+                    class="pchip">Streamlit</span></div>
+                <a href="https://jupiterchatbot.streamlit.app/" class="plink" target="_blank">Live App <i
+                    class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="proj-card">
+              <div class="pimg">
+                <div class="pimg-stripes"></div>
+                <div class="pimg-label">CAPSTONE · IOT</div>
+                <div class="pimg-icon"><i class="fas fa-robot"></i></div>
+              </div>
+              <div class="pbody">
+                <h3 class="ptitle">Semi-Autonomous Water Cleaning Robot</h3>
+                <p class="pdesc">ESP32 + BTS7960 river-cleaning robot with full ANSYS simulations of the propulsion
+                  system. Final-year capstone.</p>
+                <div class="pchips"><span class="pchip">ESP32</span><span class="pchip">Ansys</span><span
+                    class="pchip">CAD</span></div>
+                <a href="https://sites.google.com/thapar.edu/rc-water-cleaning-robot/home" class="plink"
+                  target="_blank">Project Site <i class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="proj-card">
+              <div class="pimg">
+                <div class="pimg-stripes"></div>
+                <div class="pimg-label">FNO · OPERATOR</div>
+                <div class="pimg-icon"><i class="fas fa-water"></i></div>
+              </div>
+              <div class="pbody">
+                <h3 class="ptitle">FNO — Porous Media Flow</h3>
+                <p class="pdesc">Fourier Neural Operator capturing spatiotemporal dynamics of fluid flow across
+                  simulation conditions.</p>
+                <div class="pchips"><span class="pchip">PyTorch</span><span class="pchip">FNO</span><span
+                    class="pchip">CFD</span></div>
+                <span class="plink">Internal Report</span>
+              </div>
+            </div>
+            <div class="proj-card">
+              <div class="pimg">
+                <div class="pimg-stripes"></div>
+                <div class="pimg-label">GPR · FINANCE</div>
+                <div class="pimg-icon"><i class="fas fa-chart-line"></i></div>
+              </div>
+              <div class="pbody">
+                <h3 class="ptitle">Apple Stock Prediction · GPR</h3>
+                <p class="pdesc">Gaussian Process Regression with uncertainty quantification, custom feature engineering
+                  and hyperparameter tuning.</p>
+                <div class="pchips"><span class="pchip">GPR</span><span class="pchip">scikit-learn</span><span
+                    class="pchip">Pandas</span></div>
+                <a href="https://github.com/vsingh10/Apple-Stock-Pred-via-GPR" class="plink" target="_blank">GitHub <i
+                    class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="proj-card">
+              <div class="pimg">
+                <div class="pimg-stripes"></div>
+                <div class="pimg-label">PINN · BIOMED</div>
+                <div class="pimg-icon"><i class="fas fa-heart-pulse"></i></div>
+              </div>
+              <div class="pbody">
+                <h3 class="ptitle">Glucose-Insulin PINN</h3>
+                <p class="pdesc">Physics-informed network modeling Type-1 diabetes glucose dynamics — basis for the
+                  patent-pending pseudo-pancreas.</p>
+                <div class="pchips"><span class="pchip">PINN</span><span class="pchip">PyTorch</span><span
+                    class="pchip">Healthcare</span></div>
+                <span class="plink">AICOMAS 2025</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /content -->
+  </div><!-- /stage -->
+
+  <script src="illustrations.js?v=2"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

@@ -100,6 +100,12 @@
       border-bottom: 1px solid var(--line);
     }
 
+    a.sb-mark,
+    a.sb-name {
+      display: block;
+      text-decoration: none;
+    }
+
     .sb-mark {
       display: flex;
       align-items: center;
@@ -199,6 +205,7 @@
     }
 
     .nav-item {
+      text-decoration: none;
       display: flex;
       align-items: center;
       gap: .85rem;

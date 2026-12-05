@@ -294,7 +294,7 @@ const ILLUS = {
   ${[[20,20],[400,20],[20,400],[400,400]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="none" stroke="var(--cy)" stroke-opacity=".5"/>`).join('')}
 
   <!-- Labels -->
-  <text x="20" y="14" fill="var(--cy)" opacity=".5" font-family="var(--mono)" font-size="9" letter-spacing="1.5">KNOWLEDGE.MODEL</text>
+  <text x="20" y="14" fill="var(--cy)" opacity=".5" font-family="var(--mono)" font-size="9" letter-spacing="1.5"></text>
 </svg>`,
 
   /* EXPERIENCE — Timeline / orbit of missions */
