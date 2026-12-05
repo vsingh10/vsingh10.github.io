@@ -4,162 +4,141 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Credentials · Vishal Singh — ML & Scientific Computing</title>
+  <title>Credentials · Vishal Singh · Scientific Machine Learning</title>
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
+  <meta name="theme-color" content="#0b0c10" />
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body data-page="certifications">
+<body class="page-certifications has-backdrop">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="backdrop" data-demo="attn" data-no="Fig. 8" data-title="Self-attention between drifting tokens" data-hint="your cursor is a query token" aria-hidden="true"><canvas></canvas></div>
+  <div class="backdrop-scrim" aria-hidden="true"></div>
 
-  <!-- HAMBURGER (mobile) -->
-  <button class="hbg" id="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
-  <div class="ovl" id="ovl"></div>
-
-  <!-- ═══════════ SIDEBAR ═══════════ -->
-  <aside class="sidebar" id="sidebar">
-    <div class="sb-hd">
-      <a class="sb-mark" href="index.html">PORTFOLIO</a>
-      <a class="sb-name" href="index.html">VISHAL<span>SINGH</span></a>
-      <div class="sb-role">ML & SCIENTIFIC COMPUTING</div>
+  <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="certifications.html" aria-current="page">Credentials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
-    <nav class="sb-nav">
-      <div class="nav-section">— Navigation</div>
-      <a class="nav-item" href="index.html"><span class="ni-num">01</span><i
-          class="ni-icon fas fa-circle-dot"></i>Home</a>
-      <a class="nav-item" href="about.html"><span class="ni-num">02</span><i class="ni-icon fas fa-user"></i>About
-      </a>
-      <a class="nav-item" href="education.html"><span class="ni-num">03</span><i
-          class="ni-icon fas fa-graduation-cap"></i>Education</a>
-      <a class="nav-item" href="experience.html"><span class="ni-num">04</span><i
-          class="ni-icon fas fa-briefcase"></i>Experience</a>
-      <a class="nav-item" href="research.html"><span class="ni-num">05</span><i
-          class="ni-icon fas fa-flask"></i>Research</a>
-      <a class="nav-item" href="projects.html"><span class="ni-num">06</span><i
-          class="ni-icon fas fa-cube"></i>Projects</a>
-      <a class="nav-item" href="achievements.html"><span class="ni-num">07</span><i
-          class="ni-icon fas fa-trophy"></i>Achievements</a>
-      <a class="nav-item active" href="certifications.html" aria-current="page"><span class="ni-num">08</span><i
-          class="ni-icon fas fa-certificate"></i>Credentials</a>
-      <a class="nav-item" href="contact.html"><span class="ni-num">09</span><i
-          class="ni-icon fas fa-paper-plane"></i>Contact</a>
-    </nav>
-    <div class="sb-ft">
-      <div class="sb-soc">
-        <a href="https://github.com/vsingh10" class="soc" target="_blank" aria-label="GitHub"><i
-            class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/vishal-singh10/" class="soc" target="_blank" aria-label="LinkedIn"><i
-            class="fab fa-linkedin-in"></i></a>
-        <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&hl=en" class="soc" target="_blank"
-          aria-label="Scholar"><i class="fas fa-graduation-cap"></i></a>
-        <a href="mailto:vishalsinghforcv@email.com" class="soc" aria-label="Email"><i class="fas fa-envelope"></i></a>
+  </header>
+
+  <main id="main">
+
+    <header class="page-head wrap">
+      <div class="ph-text">
+        <p class="kicker"><span class="mono">§08</span> Credentials</p>
+        <h1>Verified courses and <em>formal stamps.</em></h1>
+        <p class="lede">Courses that closed gaps, from MATLAB Onramp to LLM engineering.</p>
       </div>
-      <div class="sb-status">
-        <div class="sdot"></div>OPEN TO OPPORTUNITIES
-      </div>
+    </header>
+
+    <section class="wrap cards project-cards cert-cards">
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/llm-engineering.jpg" target="_blank" rel="noopener" aria-label="View the AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents certificate"><img src="assets/cert/web/llm-engineering.jpg" alt="AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents certificate from Udemy" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">01</span><span class="cert-date mono">Dec 2025</span></div>
+          <h3 class="card-title">AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents</h3>
+          <p>Ligency &amp; Ed Donner · Udemy</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/llm-engineering.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://ude.my/UC-e8469fb3-fd82-46d0-a644-36d1dee6fa76" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/julia-intro.jpg" target="_blank" rel="noopener" aria-label="View the Introduction to Julia certificate"><img src="assets/cert/web/julia-intro.jpg" alt="Introduction to Julia certificate from Julia Academy" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">02</span><span class="cert-date mono">Jul 2024</span></div>
+          <h3 class="card-title">Introduction to Julia</h3>
+          <p>Julia Academy</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/julia-intro.jpg" target="_blank" rel="noopener">View ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/neural-networks-deep-learning.jpg" target="_blank" rel="noopener" aria-label="View the Neural Networks and Deep Learning certificate"><img src="assets/cert/web/neural-networks-deep-learning.jpg" alt="Neural Networks and Deep Learning certificate from Coursera" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">03</span><span class="cert-date mono">Jan 2024</span></div>
+          <h3 class="card-title">Neural Networks and Deep Learning</h3>
+          <p>DeepLearning.AI · Coursera</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/neural-networks-deep-learning.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://coursera.org/verify/X24D36ZAR4L9" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/machine-learning.jpg" target="_blank" rel="noopener" aria-label="View the Machine Learning certificate"><img src="assets/cert/web/machine-learning.jpg" alt="Machine Learning certificate from Coursera" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">04</span><span class="cert-date mono">Oct 2023</span></div>
+          <h3 class="card-title">Machine Learning</h3>
+          <p>DeepLearning.AI · Coursera</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/machine-learning.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://coursera.org/verify/specialization/FY8UARXR7HAP" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/math-for-ml.jpg" target="_blank" rel="noopener" aria-label="View the Mathematics for Machine Learning certificate"><img src="assets/cert/web/math-for-ml.jpg" alt="Mathematics for Machine Learning certificate from Coursera" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">05</span><span class="cert-date mono">Jul 2023</span></div>
+          <h3 class="card-title">Mathematics for Machine Learning</h3>
+          <p>DeepLearning.AI · Coursera</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/math-for-ml.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://coursera.org/verify/specialization/6LFHANRJ34B9" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/python-intro.jpg" target="_blank" rel="noopener" aria-label="View the Introduction to Python certificate"><img src="assets/cert/web/python-intro.jpg" alt="Introduction to Python certificate from Coding Ninjas" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">06</span><span class="cert-date mono">Nov 2022</span></div>
+          <h3 class="card-title">Introduction to Python</h3>
+          <p>Coding Ninjas</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/python-intro.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://certificate.codingninjas.com/verify/07e3aa4bb5a94391" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/image-processing-onramp.jpg" target="_blank" rel="noopener" aria-label="View the Image Processing Onramp certificate"><img src="assets/cert/web/image-processing-onramp.jpg" alt="Image Processing Onramp certificate from MathWorks" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">07</span><span class="cert-date mono">Oct 2022</span></div>
+          <h3 class="card-title">Image Processing Onramp</h3>
+          <p>MathWorks</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/image-processing-onramp.jpg" target="_blank" rel="noopener">View ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/matlab-fundamentals.jpg" target="_blank" rel="noopener" aria-label="View the MATLAB Fundamentals certificate"><img src="assets/cert/web/matlab-fundamentals.jpg" alt="MATLAB Fundamentals certificate from MathWorks" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">08</span><span class="cert-date mono">Aug 2022</span></div>
+          <h3 class="card-title">MATLAB Fundamentals</h3>
+          <p>MathWorks</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/matlab-fundamentals.jpg" target="_blank" rel="noopener">View ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/matlab-onramp.jpg" target="_blank" rel="noopener" aria-label="View the MATLAB Onramp certificate"><img src="assets/cert/web/matlab-onramp.jpg" alt="MATLAB Onramp certificate from MathWorks" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">09</span><span class="cert-date mono">Jul 2022</span></div>
+          <h3 class="card-title">MATLAB Onramp</h3>
+          <p>MathWorks</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/matlab-onramp.jpg" target="_blank" rel="noopener">View ↗</a></div>
+        </article>
+    </section>
+  </main>
+
+  <nav class="wrap next-page" aria-label="Next page">
+    <a href="contact.html"><span class="kicker">Next</span><span class="next-title">Contact <span aria-hidden="true">→</span></span></a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Vishal Singh <span class="site-version">v3.0.0</span></p>
+      <ul class="social">
+        <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Scholar</a></li>
+        <li><a href="mailto:vishal.singh@mailbox.tu-dresden.de"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>
+      </ul>
     </div>
-  </aside>
+  </footer>
 
-  <!-- ═══════════ STAGE ═══════════ -->
-  <div class="stage">
-    <!-- TOPBAR -->
-    <div class="topbar">
-      <span class="tb-label">// SECTION PROGRESS</span>
-      <div class="tb-track">
-        <div class="tb-fill" id="tb-fill" style="width:88.89%"></div>
-      </div>
-      <span class="tb-pct" id="tb-pct">08 / 09</span>
-    </div>
-
-    <div class="content">
-
-      <!-- ═════ CERTIFICATIONS ═════ -->
-      <section class="page active" id="pg-certifications">
-        <div class="page-inner">
-          <header class="pg-head fade f1">
-            <div class="pg-eyebrow">08 / Credentials</div>
-            <h2 class="pg-title">Verified courses and <em>formal stamps.</em></h2>
-            <p class="pg-sub">Coursework that closed gaps — Coursera, NPTEL, official issuer programs.</p>
-          </header>
-
-          <div class="split fade f2">
-            <div>
-              <div class="cert-grid">
-                <div class="cert-card">
-                  <div class="cc-stripe"></div>
-                  <div class="cc-content"><i class="cc-icon fas fa-certificate"></i>
-                    <div class="cc-name">Machine Learning Specialization</div>
-                    <div class="cc-issuer">Coursera · DeepLearning.AI</div>
-                  </div>
-                </div>
-                <div class="cert-card">
-                  <div class="cc-stripe"></div>
-                  <div class="cc-content"><i class="cc-icon fas fa-certificate"></i>
-                    <div class="cc-name">Deep Learning Specialization</div>
-                    <div class="cc-issuer">Coursera · Stanford</div>
-                  </div>
-                </div>
-                <div class="cert-card">
-                  <div class="cc-stripe"></div>
-                  <div class="cc-content"><i class="cc-icon fas fa-certificate"></i>
-                    <div class="cc-name">TensorFlow Developer</div>
-                    <div class="cc-issuer">Coursera</div>
-                  </div>
-                </div>
-                <div class="cert-card">
-                  <div class="cc-stripe"></div>
-                  <div class="cc-content"><i class="cc-icon fas fa-certificate"></i>
-                    <div class="cc-name">Python for Data Science</div>
-                    <div class="cc-issuer">NPTEL</div>
-                  </div>
-                </div>
-                <div class="cert-card">
-                  <div class="cc-stripe"></div>
-                  <div class="cc-content"><i class="cc-icon fas fa-certificate"></i>
-                    <div class="cc-name">Julia Programming</div>
-                    <div class="cc-issuer">JuliaAcademy</div>
-                  </div>
-                </div>
-                <div class="cert-card">
-                  <div class="cc-stripe"></div>
-                  <div class="cc-content"><i class="cc-icon fas fa-certificate"></i>
-                    <div class="cc-name">Foundations of Quantum</div>
-                    <div class="cc-issuer">Onramp · IBM</div>
-                  </div>
-                </div>
-                <div class="cert-card">
-                  <div class="cc-stripe"></div>
-                  <div class="cc-content"><i class="cc-icon fas fa-certificate"></i>
-                    <div class="cc-name">Generative AI with LLMs</div>
-                    <div class="cc-issuer">Coursera · DeepLearning.AI</div>
-                  </div>
-                </div>
-                <div class="cert-card">
-                  <div class="cc-stripe"></div>
-                  <div class="cc-content"><i class="cc-icon fas fa-certificate"></i>
-                    <div class="cc-name">Computer Vision Basics</div>
-                    <div class="cc-issuer">Coursera</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="illus illus-corners" id="illus-certifications">
-              <span class="ic1"></span><span class="ic2"></span>
-              <div class="illus-meta"><span>SIGNED · VERIFIED</span><span>· 8 / 8</span></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-    </div><!-- /content -->
-  </div><!-- /stage -->
-
-  <script src="illustrations.js?v=2"></script>
   <script src="main.js"></script>
+  <script src="js/attn.js"></script>
 </body>
 
 </html>

@@ -4,110 +4,95 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact · Vishal Singh — ML & Scientific Computing</title>
+  <title>Contact · Vishal Singh · Scientific Machine Learning</title>
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
+  <meta name="theme-color" content="#0b0c10" />
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body data-page="contact">
+<body class="page-contact has-backdrop">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="backdrop" data-demo="scope" data-no="Fig. 9" data-title="Oscilloscope in X–Y mode" data-hint="move across the page to change a : b" aria-hidden="true"><canvas></canvas></div>
+  <div class="backdrop-scrim" aria-hidden="true"></div>
 
-  <!-- HAMBURGER (mobile) -->
-  <button class="hbg" id="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
-  <div class="ovl" id="ovl"></div>
-
-  <!-- ═══════════ SIDEBAR ═══════════ -->
-  <aside class="sidebar" id="sidebar">
-    <div class="sb-hd">
-      <a class="sb-mark" href="index.html">PORTFOLIO</a>
-      <a class="sb-name" href="index.html">VISHAL<span>SINGH</span></a>
-      <div class="sb-role">ML & SCIENTIFIC COMPUTING</div>
+  <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="certifications.html">Credentials</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
-    <nav class="sb-nav">
-      <div class="nav-section">— Navigation</div>
-      <a class="nav-item" href="index.html"><span class="ni-num">01</span><i
-          class="ni-icon fas fa-circle-dot"></i>Home</a>
-      <a class="nav-item" href="about.html"><span class="ni-num">02</span><i class="ni-icon fas fa-user"></i>About
-      </a>
-      <a class="nav-item" href="education.html"><span class="ni-num">03</span><i
-          class="ni-icon fas fa-graduation-cap"></i>Education</a>
-      <a class="nav-item" href="experience.html"><span class="ni-num">04</span><i
-          class="ni-icon fas fa-briefcase"></i>Experience</a>
-      <a class="nav-item" href="research.html"><span class="ni-num">05</span><i
-          class="ni-icon fas fa-flask"></i>Research</a>
-      <a class="nav-item" href="projects.html"><span class="ni-num">06</span><i
-          class="ni-icon fas fa-cube"></i>Projects</a>
-      <a class="nav-item" href="achievements.html"><span class="ni-num">07</span><i
-          class="ni-icon fas fa-trophy"></i>Achievements</a>
-      <a class="nav-item" href="certifications.html"><span class="ni-num">08</span><i
-          class="ni-icon fas fa-certificate"></i>Credentials</a>
-      <a class="nav-item active" href="contact.html" aria-current="page"><span class="ni-num">09</span><i
-          class="ni-icon fas fa-paper-plane"></i>Contact</a>
-    </nav>
-    <div class="sb-ft">
-      <div class="sb-soc">
-        <a href="https://github.com/vsingh10" class="soc" target="_blank" aria-label="GitHub"><i
-            class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/vishal-singh10/" class="soc" target="_blank" aria-label="LinkedIn"><i
-            class="fab fa-linkedin-in"></i></a>
-        <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&hl=en" class="soc" target="_blank"
-          aria-label="Scholar"><i class="fas fa-graduation-cap"></i></a>
-        <a href="mailto:vishalsinghforcv@email.com" class="soc" aria-label="Email"><i class="fas fa-envelope"></i></a>
+  </header>
+
+  <main id="main">
+
+    <header class="page-head wrap">
+      <div class="ph-text">
+        <p class="kicker"><span class="mono">§09</span> Contact</p>
+        <h1>Channel is <em>open.</em></h1>
+        <p class="lede">Drop a line about research collaborations, internships, or anything in the AI-for-science neighbourhood.</p>
       </div>
-      <div class="sb-status">
-        <div class="sdot"></div>OPEN TO OPPORTUNITIES
+    </header>
+
+    <section class="section wrap ">
+      <h2 class="section-label">Email</h2>
+      <div class="section-body">
+        <p><a class="email" href="mailto:vishal.singh@mailbox.tu-dresden.de">vishal.singh@mailbox.tu-dresden.de</a></p>
       </div>
+    </section>
+
+    <section class="section wrap ">
+      <h2 class="section-label">Elsewhere</h2>
+      <div class="section-body">
+        <dl class="deflist">
+          <div><dt>Based in</dt><dd>Dresden, Germany</dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/vsingh10" target="_blank" rel="noopener">github.com/vsingh10</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener">linkedin.com/in/vishal-singh10</a></dd></div>
+          <div><dt>Google Scholar</dt><dd><a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&amp;hl=en" target="_blank" rel="noopener">Publication profile</a></dd></div>
+          <div><dt>CV</dt><dd><a href="assets/Vishal_Resume.pdf" download>Download PDF</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <nav class="wrap next-page" aria-label="Next page">
+    <a href="index.html"><span class="kicker">Next</span><span class="next-title">Home <span aria-hidden="true">→</span></span></a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Vishal Singh <span class="site-version">v3.0.0</span></p>
+      <ul class="social">
+        <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Scholar</a></li>
+        <li><a href="mailto:vishal.singh@mailbox.tu-dresden.de"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>
+      </ul>
     </div>
-  </aside>
+  </footer>
 
-  <!-- ═══════════ STAGE ═══════════ -->
-  <div class="stage">
-    <!-- TOPBAR -->
-    <div class="topbar">
-      <span class="tb-label">// SECTION PROGRESS</span>
-      <div class="tb-track">
-        <div class="tb-fill" id="tb-fill" style="width:100.00%"></div>
-      </div>
-      <span class="tb-pct" id="tb-pct">09 / 09</span>
-    </div>
-
-    <div class="content">
-
-      <!-- ═════ CONTACT ═════ -->
-      <section class="page active" id="pg-contact">
-        <div class="page-inner">
-          <div class="pg-eyebrow fade f1">09 / Contact</div>
-          <h2 class="pg-title fade f2" style="text-align:center;">Channel is <em>open.</em></h2>
-          <p class="pg-sub fade f3" style="text-align:center;">Drop a signal — research collaborations, internships, or
-            anything in the AI-for-science neighborhood.</p>
-
-          <div class="contact-illus fade f3" id="illus-contact"></div>
-
-          <a href="mailto:vishalsinghforcv@email.com" class="email-link fade f4"><i class="fas fa-envelope"></i>&nbsp;
-            vishalsinghforcv@email.com</a>
-
-          <div class="contact-btns fade f5">
-            <a href="https://github.com/vsingh10" class="btn ghost" target="_blank"><i
-                class="fab fa-github"></i>GitHub</a>
-            <a href="https://www.linkedin.com/in/vishal-singh10/" class="btn ghost" target="_blank"><i
-                class="fab fa-linkedin-in"></i>LinkedIn</a>
-            <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&hl=en" class="btn ghost" target="_blank"><i
-                class="fas fa-graduation-cap"></i>Scholar</a>
-          </div>
-
-          <p class="fn fade f6">© 2026 Vishal Singh · Built with <i class="fas fa-coffee"></i> and code · v 3.0</p>
-        </div>
-      </section>
-
-    </div><!-- /content -->
-  </div><!-- /stage -->
-
-  <script src="illustrations.js?v=2"></script>
   <script src="main.js"></script>
+  <script src="js/scope.js"></script>
 </body>
 
 </html>

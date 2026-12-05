@@ -4,301 +4,218 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Experience · Vishal Singh — ML & Scientific Computing</title>
+  <title>Experience · Vishal Singh · Scientific Machine Learning</title>
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
+  <meta name="theme-color" content="#0b0c10" />
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body data-page="experience">
+<body class="page-experience has-backdrop">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="backdrop" data-demo="optim" data-no="Fig. 3" data-title="Optimisers descending Himmelblau’s function" data-hint="move your cursor to release new particles" aria-hidden="true"><canvas></canvas></div>
+  <div class="backdrop-scrim" aria-hidden="true"></div>
 
-  <!-- HAMBURGER (mobile) -->
-  <button class="hbg" id="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
-  <div class="ovl" id="ovl"></div>
-
-  <!-- ═══════════ SIDEBAR ═══════════ -->
-  <aside class="sidebar" id="sidebar">
-    <div class="sb-hd">
-      <a class="sb-mark" href="index.html">PORTFOLIO</a>
-      <a class="sb-name" href="index.html">VISHAL<span>SINGH</span></a>
-      <div class="sb-role">ML & SCIENTIFIC COMPUTING</div>
+  <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="education.html">Education</a>
+        <a href="experience.html" aria-current="page">Experience</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="certifications.html">Credentials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
-    <nav class="sb-nav">
-      <div class="nav-section">— Navigation</div>
-      <a class="nav-item" href="index.html"><span class="ni-num">01</span><i
-          class="ni-icon fas fa-circle-dot"></i>Home</a>
-      <a class="nav-item" href="about.html"><span class="ni-num">02</span><i class="ni-icon fas fa-user"></i>About
-      </a>
-      <a class="nav-item" href="education.html"><span class="ni-num">03</span><i
-          class="ni-icon fas fa-graduation-cap"></i>Education</a>
-      <a class="nav-item active" href="experience.html" aria-current="page"><span class="ni-num">04</span><i
-          class="ni-icon fas fa-briefcase"></i>Experience</a>
-      <a class="nav-item" href="research.html"><span class="ni-num">05</span><i
-          class="ni-icon fas fa-flask"></i>Research</a>
-      <a class="nav-item" href="projects.html"><span class="ni-num">06</span><i
-          class="ni-icon fas fa-cube"></i>Projects</a>
-      <a class="nav-item" href="achievements.html"><span class="ni-num">07</span><i
-          class="ni-icon fas fa-trophy"></i>Achievements</a>
-      <a class="nav-item" href="certifications.html"><span class="ni-num">08</span><i
-          class="ni-icon fas fa-certificate"></i>Credentials</a>
-      <a class="nav-item" href="contact.html"><span class="ni-num">09</span><i
-          class="ni-icon fas fa-paper-plane"></i>Contact</a>
-    </nav>
-    <div class="sb-ft">
-      <div class="sb-soc">
-        <a href="https://github.com/vsingh10" class="soc" target="_blank" aria-label="GitHub"><i
-            class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/vishal-singh10/" class="soc" target="_blank" aria-label="LinkedIn"><i
-            class="fab fa-linkedin-in"></i></a>
-        <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&hl=en" class="soc" target="_blank"
-          aria-label="Scholar"><i class="fas fa-graduation-cap"></i></a>
-        <a href="mailto:vishalsinghforcv@email.com" class="soc" aria-label="Email"><i class="fas fa-envelope"></i></a>
+  </header>
+
+  <main id="main">
+
+    <header class="page-head wrap">
+      <div class="ph-text">
+        <p class="kicker"><span class="mono">§04</span> Experience</p>
+        <h1>Eight roles across <em>research labs and industry.</em></h1>
+        <p class="lede">From neural operators for fluid flow, through physics-informed networks, surrogate models and diffusion models, to LLM agents shipped in production.</p>
       </div>
-      <div class="sb-status">
-        <div class="sdot"></div>OPEN TO OPPORTUNITIES
-      </div>
-    </div>
-  </aside>
+    </header>
 
-  <!-- ═══════════ STAGE ═══════════ -->
-  <div class="stage">
-    <!-- TOPBAR -->
-    <div class="topbar">
-      <span class="tb-label">// SECTION PROGRESS</span>
-      <div class="tb-track">
-        <div class="tb-fill" id="tb-fill" style="width:44.44%"></div>
-      </div>
-      <span class="tb-pct" id="tb-pct">04 / 09</span>
-    </div>
-
-    <div class="content">
-
-      <!-- ═════ EXPERIENCE ═════ -->
-      <section class="page active" id="pg-experience">
-        <div class="page-inner">
-          <header class="pg-head fade f1">
-            <div class="pg-eyebrow">04 / Experience</div>
-            <h2 class="pg-title">Six missions across <em>research labs and industry.</em></h2>
-            <p class="pg-sub">From CFD pipelines at IIT Delhi to surrogate models at JuliaHub — pick a mission to see
-              the brief.</p>
-          </header>
-
-          <div class="exp-grid fade f2">
-            <div class="exp-menu">
-              <div class="exp-tab on" data-exp="e1">
-                <div class="et-co">IISc Bengaluru</div>
-                <div class="et-role">SciML Intern</div>
-                <div class="et-yr">Apr 2025 — Now</div>
-              </div>
-              <div class="exp-tab" data-exp="e2">
-                <div class="et-co">JuliaHub</div>
-                <div class="et-role">ML Intern</div>
-                <div class="et-yr">Jan — Mar 2025</div>
-              </div>
-              <div class="exp-tab" data-exp="e3">
-                <div class="et-co">Samsung R&D</div>
-                <div class="et-role">PRISM Intern</div>
-                <div class="et-yr">Oct 2024 — Apr 2025</div>
-              </div>
-              <div class="exp-tab" data-exp="e4">
-                <div class="et-co">TIET / IIITDM</div>
-                <div class="et-role">UG Researcher</div>
-                <div class="et-yr">Feb 2024 — Jun 2025</div>
-              </div>
-              <div class="exp-tab" data-exp="e5">
-                <div class="et-co">École Polytechnique MTL</div>
-                <div class="et-role">MITACS Intern</div>
-                <div class="et-yr">Jun — Aug 2024</div>
-              </div>
-              <div class="exp-tab" data-exp="e6">
-                <div class="et-co">IIT Delhi</div>
-                <div class="et-role">DL Intern</div>
-                <div class="et-yr">Jun 2023 — Jun 2024</div>
-              </div>
-            </div>
-
-            <div>
-              <div class="exp-detail on" id="e1">
-                <div class="exp-detail-head">
-                  <div class="exp-co-name">NMCAD LAB · IISc BENGALURU</div>
-                  <div class="exp-role-big">Scientific ML Intern</div>
-                  <div class="exp-period">APR 2025 — PRESENT</div>
-                </div>
-                <p class="exp-desc">Research on auxetic metamaterials, fatigue crack growth prediction, and Industry 4.0
-                  applications — using physics-informed neural networks and hybrid FEM-PINN solvers.</p>
-                <div class="exp-kpis">
-                  <div class="kpi">
-                    <div class="kpi-val">3</div>
-                    <div class="kpi-lbl">Journals</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">2</div>
-                    <div class="kpi-lbl">Conferences</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">FEM+PINN</div>
-                    <div class="kpi-lbl">Method</div>
-                  </div>
-                </div>
-                <ul class="exp-list">
-                  <li>Built FEM-PINN hybrid solver for fatigue crack growth analysis</li>
-                  <li>3 journal papers + 2 conference papers published or submitted</li>
-                  <li>Presented work at ICESM 2025</li>
-                </ul>
-              </div>
-              <div class="exp-detail" id="e2">
-                <div class="exp-detail-head">
-                  <div class="exp-co-name">JULIAHUB · BENGALURU</div>
-                  <div class="exp-role-big">Machine Learning Intern</div>
-                  <div class="exp-period">JAN 2025 — MAR 2025</div>
-                </div>
-                <p class="exp-desc">Enhanced JuliaSimSurrogates for GUI deployment and optimized the Surrogatize.jl
-                  testing pipeline, cutting test time by 50%.</p>
-                <div class="exp-kpis">
-                  <div class="kpi">
-                    <div class="kpi-val">50%</div>
-                    <div class="kpi-lbl">Test Time Cut</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">GUI</div>
-                    <div class="kpi-lbl">Deployment</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">Julia</div>
-                    <div class="kpi-lbl">Stack</div>
-                  </div>
-                </div>
-                <ul class="exp-list">
-                  <li>Cut Surrogatize.jl test runtime from 3 hours down to 1.5 hours</li>
-                  <li>Integrated surrogate tuning into cloud workflows</li>
-                  <li>Polished JuliaSimSurrogates UI for GUI deployment</li>
-                </ul>
-              </div>
-              <div class="exp-detail" id="e3">
-                <div class="exp-detail-head">
-                  <div class="exp-co-name">SAMSUNG R&D · REMOTE</div>
-                  <div class="exp-role-big">Samsung PRISM Intern</div>
-                  <div class="exp-period">OCT 2024 — APR 2025</div>
-                </div>
-                <p class="exp-desc">Built a video-generation framework using diffusion models, working under Samsung's
-                  Visual Intelligence team.</p>
-                <div class="exp-kpis">
-                  <div class="kpi">
-                    <div class="kpi-val">Diffusion</div>
-                    <div class="kpi-lbl">Method</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">UNet</div>
-                    <div class="kpi-lbl">Arch</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">Video</div>
-                    <div class="kpi-lbl">Generation</div>
-                  </div>
-                </div>
-                <ul class="exp-list">
-                  <li>Designed temporal consistency module for video diffusion</li>
-                  <li>Implemented lightweight UNet for faster generation</li>
-                </ul>
-              </div>
-              <div class="exp-detail" id="e4">
-                <div class="exp-detail-head">
-                  <div class="exp-co-name">TIET & IIITDM KANCHEEPURAM</div>
-                  <div class="exp-role-big">Undergraduate Research Assistant</div>
-                  <div class="exp-period">FEB 2024 — JUN 2025</div>
-                </div>
-                <p class="exp-desc">Explored PINNs, Neural Operators, KANs and PI-KANs applied to aerospace, biomedical
-                  and computational mechanics problems.</p>
-                <div class="exp-kpis">
-                  <div class="kpi">
-                    <div class="kpi-val">PINN</div>
-                    <div class="kpi-lbl">Framework</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">KAN</div>
-                    <div class="kpi-lbl">Arch</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">Patent</div>
-                    <div class="kpi-lbl">Filed</div>
-                  </div>
-                </div>
-                <ul class="exp-list">
-                  <li>First-author paper on PINNs for biomedical analysis</li>
-                  <li>Trained KANs on multi-physics simulation problems</li>
-                  <li>Received internal R&D grant for healthcare AI</li>
-                </ul>
-              </div>
-              <div class="exp-detail" id="e5">
-                <div class="exp-detail-head">
-                  <div class="exp-co-name">ÉCOLE POLYTECHNIQUE DE MONTRÉAL · CANADA</div>
-                  <div class="exp-role-big">MITACS Globalink Research Intern</div>
-                  <div class="exp-period">JUN 2024 — AUG 2024</div>
-                </div>
-                <p class="exp-desc">Fully funded research developing FNO, DeepONet, and PINO models for porous media
-                  flow simulation.</p>
-                <div class="exp-kpis">
-                  <div class="kpi">
-                    <div class="kpi-val">FNO</div>
-                    <div class="kpi-lbl">Arch</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">3D</div>
-                    <div class="kpi-lbl">Darcy Flow</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">MITACS</div>
-                    <div class="kpi-lbl">Fellowship</div>
-                  </div>
-                </div>
-                <ul class="exp-list">
-                  <li>Trained FNO and PINO on 3D Darcy flow datasets</li>
-                  <li>Custom collocation loss for PINO training</li>
-                  <li>Published internal report on permeability prediction</li>
-                </ul>
-              </div>
-              <div class="exp-detail" id="e6">
-                <div class="exp-detail-head">
-                  <div class="exp-co-name">SMICR GROUP · IIT DELHI</div>
-                  <div class="exp-role-big">Deep Learning Intern</div>
-                  <div class="exp-period">JUN 2023 — JUN 2024</div>
-                </div>
-                <p class="exp-desc">Predicted boundary-layer thickness on LPT blades using FNO at 91% accuracy and built
-                  ANN models for aerodynamic coefficients.</p>
-                <div class="exp-kpis">
-                  <div class="kpi">
-                    <div class="kpi-val">91%</div>
-                    <div class="kpi-lbl">FNO Accuracy</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">ANN</div>
-                    <div class="kpi-lbl">Aero Model</div>
-                  </div>
-                  <div class="kpi">
-                    <div class="kpi-val">CFD</div>
-                    <div class="kpi-lbl">Pipeline</div>
-                  </div>
-                </div>
-                <ul class="exp-list">
-                  <li>91% accuracy with FNO on boundary-layer thickness</li>
-                  <li>Solver-free aerodynamic prediction pipeline</li>
-                  <li>Integrated CFD data into ML-ready format</li>
-                </ul>
-              </div>
-            </div>
+    <section class="section wrap ">
+      <h2 class="section-label">Positions</h2>
+      <div class="section-body">
+        <div class="entries">
+        <article class="entry exp-entry">
+          <div class="entry-side">
+            <p class="entry-meta">Jul – Sep 2026</p>
+            <a class="entry-logo-link" href="https://www.sbx-india.com/" target="_blank" rel="noopener"><img class="entry-logo on-dark" src="assets/logos/exp/dix.png" alt="DIX Systems Labs logo" loading="lazy" /><img class="entry-logo on-light" src="assets/logos/exp/dix-light.png" alt="DIX Systems Labs logo" loading="lazy" /></a>
           </div>
+          <div>
+            <h3 class="entry-title">Junior Data Scientist</h3>
+            <p class="entry-org"><a href="https://www.sbx-india.com/" target="_blank" rel="noopener">DIX Systems Labs</a> (an <a href="https://sbx-corp.com/" target="_blank" rel="noopener">SBX Group</a> company, Tokyo) · Remote, Hyderabad</p>
+            <p class="stat"><span class="big-num">24+</span>updates shipped across 7 systems</p>
+            <p>AI agents and production ML features for healthcare and industrial software.</p>
+            <ul class="list">
+          <li>Built AI agents that automatically find and correct errors in digitised hospital documents (medicine names, doctor names and medical shorthand), improving medical-record accuracy</li>
+          <li>Built and launched features across two industrial platforms (Next.js, MongoDB, JWT, Python, AWS S3, MLflow): secure user access, automated data extraction and self-retraining ML pipelines</li>
+        </ul>
+            <ul class="tags"><li>AI agents</li><li>Next.js</li><li>MongoDB</li><li>AWS S3</li><li>MLflow</li></ul>
+          </div>
+        </article>
+        <article class="entry exp-entry">
+          <div class="entry-side">
+            <p class="entry-meta">Oct 2025 – Jun 2026</p>
+            <a class="entry-logo-link" href="https://vikasietum.com/" target="_blank" rel="noopener"><img class="entry-logo on-dark" src="assets/logos/exp/vikasietum.png" alt="Vikasietum Technology logo" loading="lazy" /><img class="entry-logo on-light" src="assets/logos/exp/vikasietum-light.png" alt="Vikasietum Technology logo" loading="lazy" /></a>
+          </div>
+          <div>
+            <h3 class="entry-title">Junior Data Scientist</h3>
+            <p class="entry-org"><a href="https://vikasietum.com/" target="_blank" rel="noopener">Vikasietum Technology</a> (engineering partner of <a href="https://sbx-corp.com/" target="_blank" rel="noopener">SBX Corp.</a>, Japan) · Pune</p>
+            <p class="stat"><span class="big-num">8+</span>autonomous agents developed</p>
+            <p>LLM-based healthcare applications, from evaluation to deployment.</p>
+            <ul class="list">
+          <li>Designed and benchmarked evaluation pipelines for medical dialogue systems, optimising prompts and assessing model reliability, safety and explainability on domain-specific data</li>
+          <li>Built, tested and deployed autonomous agents for real-world healthcare use cases, and optimised core pipelines for performance and scalability</li>
+        </ul>
+            <ul class="tags"><li>LLMs</li><li>Evaluation</li><li>Agents</li><li>Healthcare</li></ul>
+          </div>
+        </article>
+        <article class="entry exp-entry">
+          <div class="entry-side">
+            <p class="entry-meta">Apr 2025 – Present</p>
+            <a class="entry-logo-link" href="https://iisc.ac.in/" target="_blank" rel="noopener"><img class="entry-logo on-dark is-seal" src="assets/logos/exp/iisc.png" alt="Indian Institute of Science logo" loading="lazy" /><img class="entry-logo on-light is-seal" src="assets/logos/exp/iisc-light.png" alt="Indian Institute of Science logo" loading="lazy" /></a>
+          </div>
+          <div>
+            <h3 class="entry-title">SciML Intern</h3>
+            <p class="entry-org"><a href="https://iisc.ac.in/" target="_blank" rel="noopener">Indian Institute of Science</a> &amp; <a href="https://www.iiitdm.ac.in/" target="_blank" rel="noopener">IIITDM Kancheepuram</a> · Part-time, remote</p>
+            <p class="stat"><span class="big-num">2 + 2</span>submitted journal + accepted conference papers</p>
+            <p>Research at the NMCAD and AIMS Labs on auxetic metamaterial optimisation, fatigue crack growth modelling and Industry 4.0 applications.</p>
+            <ul class="list">
+          <li>Developing PINNs, neural operators and Kolmogorov–Arnold networks for engineering and scientific-computing problems</li>
+          <li>Contributed to 2 submitted journal manuscripts and 2 accepted conference papers</li>
+        </ul>
+            <ul class="tags"><li>PINN</li><li>Neural operators</li><li>KAN</li><li>Metamaterials</li></ul>
+          </div>
+        </article>
+        <article class="entry exp-entry">
+          <div class="entry-side">
+            <p class="entry-meta">Jan – Mar 2025</p>
+            <a class="entry-logo-link" href="https://juliahub.com/" target="_blank" rel="noopener"><img class="entry-logo on-dark" src="assets/logos/exp/juliahub.png" alt="JuliaHub logo" loading="lazy" /><img class="entry-logo on-light" src="assets/logos/exp/juliahub-light.png" alt="JuliaHub logo" loading="lazy" /></a>
+          </div>
+          <div>
+            <h3 class="entry-title">Machine Learning Intern</h3>
+            <p class="entry-org"><a href="https://juliahub.com/" target="_blank" rel="noopener">JuliaHub</a> · Bengaluru</p>
+            <p class="stat"><span class="big-num">−50%</span>test runtime</p>
+            <p>Surrogate modelling with JuliaSimSurrogates and Surrogatize.jl.</p>
+            <ul class="list">
+          <li>Reproduced the core pipeline results (DataGeneration, Preprocessing, DigitalEcho) from JuliaSimSurrogates and wrote deployment documentation for the GUI team covering the MTK model workflow</li>
+          <li>Implemented gradient testing in Surrogatize.jl, cutting test execution from 3 hours to 1.5 hours</li>
+        </ul>
+            <ul class="tags"><li>Julia</li><li>Surrogate models</li><li>ModelingToolkit</li></ul>
+          </div>
+        </article>
+        <article class="entry exp-entry">
+          <div class="entry-side">
+            <p class="entry-meta">Oct 2024 – Apr 2025</p>
+            <a class="entry-logo-link" href="https://research.samsung.com/sri-b" target="_blank" rel="noopener"><img class="entry-logo on-dark" src="assets/logos/exp/samsung.png" alt="Samsung Research logo" loading="lazy" /><img class="entry-logo on-light" src="assets/logos/exp/samsung-light.png" alt="Samsung Research logo" loading="lazy" /></a>
+          </div>
+          <div>
+            <h3 class="entry-title">Samsung PRISM Intern</h3>
+            <p class="entry-org"><a href="https://research.samsung.com/sri-b" target="_blank" rel="noopener">Samsung R&amp;D Institute</a> · Remote, Bengaluru</p>
+            <p class="stat"><span class="big-num">720p</span>at 30 FPS</p>
+            <p>A video-generation framework built on diffusion models, mentored by researchers from Samsung’s Visual Intelligence Team.</p>
+            <ul class="list">
+          <li>Generates 720p video at 30 FPS with improved temporal consistency</li>
+        </ul>
+            <ul class="tags"><li>Diffusion models</li><li>Video generation</li></ul>
+          </div>
+        </article>
+        <article class="entry exp-entry">
+          <div class="entry-side">
+            <p class="entry-meta">Feb 2024 – Jun 2025</p>
+            <a class="entry-logo-link" href="https://www.thapar.edu/" target="_blank" rel="noopener"><img class="entry-logo on-dark" src="assets/logos/exp/thapar.png" alt="Thapar Institute of Engineering and Technology logo" loading="lazy" /><img class="entry-logo on-light" src="assets/logos/exp/thapar-light.png" alt="Thapar Institute of Engineering and Technology logo" loading="lazy" /></a>
+          </div>
+          <div>
+            <h3 class="entry-title">Undergraduate Research Assistant</h3>
+            <p class="entry-org"><a href="https://www.thapar.edu/" target="_blank" rel="noopener">Thapar Institute of Engineering and Technology</a> · Hybrid, Patiala</p>
+            
+            <p>Interdisciplinary research spanning aerospace engineering, biomedical engineering and computational solid mechanics.</p>
+            <ul class="list">
+          <li>Applied scientific machine learning, especially PINNs, to problems in mechanics and healthcare</li>
+          <li>Outcomes: one published paper, one conference presentation and one patent application</li>
+        </ul>
+            <ul class="tags"><li>PINN</li><li>Biomedical</li><li>Solid mechanics</li></ul>
+          </div>
+        </article>
+        <article class="entry exp-entry">
+          <div class="entry-side">
+            <p class="entry-meta">Jun – Aug 2024</p>
+            <a class="entry-logo-link" href="https://www.polymtl.ca/" target="_blank" rel="noopener"><img class="entry-logo on-dark" src="assets/logos/exp/polytechnique.png" alt="Polytechnique Montréal logo" loading="lazy" /><img class="entry-logo on-light" src="assets/logos/exp/polytechnique-light.png" alt="Polytechnique Montréal logo" loading="lazy" /></a>
+          </div>
+          <div>
+            <h3 class="entry-title">MITACS Globalink Research Intern</h3>
+            <p class="entry-org"><a href="https://www.polymtl.ca/" target="_blank" rel="noopener">École Polytechnique de Montréal</a> · Fully funded, Canada</p>
+            <p class="stat"><span class="big-num">89%</span>FNO accuracy</p>
+            <p>Project: Fourier Neural Operator for predicting flow in porous media.</p>
+            <ul class="list">
+          <li>Engineered predictive frameworks with FNO, Physics-Informed Neural Operator and DeepONet to approximate flow dynamics; FNO was the most accurate</li>
+        </ul>
+            <ul class="tags"><li>FNO</li><li>PINO</li><li>DeepONet</li></ul>
+          </div>
+        </article>
+        <article class="entry exp-entry">
+          <div class="entry-side">
+            <p class="entry-meta">Jun 2023 – Jun 2024</p>
+            <a class="entry-logo-link" href="https://home.iitd.ac.in/" target="_blank" rel="noopener"><img class="entry-logo on-dark is-seal" src="assets/logos/exp/iitd.png" alt="IIT Delhi logo" loading="lazy" /><img class="entry-logo on-light is-seal" src="assets/logos/exp/iitd-light.png" alt="IIT Delhi logo" loading="lazy" /></a>
+          </div>
+          <div>
+            <h3 class="entry-title">Deep Learning Intern</h3>
+            <p class="entry-org">SMICR Group, <a href="https://home.iitd.ac.in/" target="_blank" rel="noopener">IIT Delhi</a> · Hybrid, New Delhi</p>
+            <p class="stat"><span class="big-num">91%</span>FNO accuracy</p>
+            <p>Project: qualitative prediction of boundary-layer thickness via machine learning.</p>
+            <ul class="list">
+          <li>Implemented a Fourier Neural Operator to predict boundary-layer thickness over a T106A low-pressure turbine blade across Mach numbers</li>
+          <li>Captured complex spatial dependencies in boundary-layer data using Fourier transforms and deep learning</li>
+          <li>Built ANN models to predict skin friction, pressure coefficient and boundary-layer distribution along the blade surface</li>
+        </ul>
+            <ul class="tags"><li>FNO</li><li>ANN</li><li>Turbomachinery</li></ul>
+          </div>
+        </article>
         </div>
-      </section>
+      </div>
+    </section>
+  </main>
 
-    </div><!-- /content -->
-  </div><!-- /stage -->
+  <nav class="wrap next-page" aria-label="Next page">
+    <a href="research.html"><span class="kicker">Next</span><span class="next-title">Research <span aria-hidden="true">→</span></span></a>
+  </nav>
 
-  <script src="illustrations.js?v=2"></script>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Vishal Singh <span class="site-version">v3.0.0</span></p>
+      <ul class="social">
+        <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Scholar</a></li>
+        <li><a href="mailto:vishal.singh@mailbox.tu-dresden.de"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
   <script src="main.js"></script>
+  <script src="js/optim.js"></script>
 </body>
 
 </html>
