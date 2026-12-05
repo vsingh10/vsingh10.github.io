@@ -39,6 +39,41 @@ const Lab = (() => {
   };
   const rgba = (c, a = 1) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
 
+  /* ── Theme: dark by default. Figures hold references to the COLORS arrays,
+        so the palette is swapped in place and every canvas picks it up next frame. ── */
+  const PALETTES = {
+    dark: { bg: [11, 12, 16], amber: [252, 176, 69], teal: [64, 196, 170], coral: [240, 96, 84], ink: [236, 232, 225], violet: [150, 128, 255] },
+    light: { bg: [248, 234, 240], amber: [196, 118, 8], teal: [15, 125, 110], coral: [196, 61, 49], ink: [20, 23, 28], violet: [104, 78, 220] },
+  };
+  const theme = () => (document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
+  function applyPalette() {
+    const p = PALETTES[theme()];
+    for (const k in p) COLORS[k].splice(0, 3, ...p[k]);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = theme() === 'light' ? '#f8eaf0' : '#0b0c10';
+  }
+  function setTheme(t) {
+    const root = document.documentElement;
+    root.classList.add('theme-switching');
+    if (t === 'light') root.dataset.theme = 'light'; else delete root.dataset.theme;
+    try { localStorage.setItem('theme', t); } catch (e) { /* private mode: theme lasts for this page only */ }
+    applyPalette();
+    syncToggle();
+    document.dispatchEvent(new CustomEvent('lab:theme', { detail: t }));
+    setTimeout(() => root.classList.remove('theme-switching'), 400);
+  }
+  function syncToggle() {
+    const b = document.querySelector('.theme-toggle');
+    if (b) b.setAttribute('aria-label', theme() === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+  }
+  function initTheme() {
+    applyPalette();
+    syncToggle();
+    const b = document.querySelector('.theme-toggle');
+    if (b) b.addEventListener('click', () => setTheme(theme() === 'light' ? 'dark' : 'light'));
+  }
+  applyPalette();
+
   /* ── Canvas that tracks its CSS size and device pixel ratio ── */
   function setup(canvas, opts = {}) {
     const ctx = canvas.getContext('2d');
@@ -176,6 +211,7 @@ const Lab = (() => {
   }
 
   function init() {
+    initTheme();
     document.querySelectorAll('[data-tex]').forEach((el) => tex(el, el.dataset.tex, el.dataset.display === '1'));
     document.querySelectorAll('[data-demo]').forEach((el) => {
       const fn = demos[el.dataset.demo];
@@ -184,7 +220,7 @@ const Lab = (() => {
     });
   }
 
-  return { reduce, lut, COLORS, rgba, setup, animate, local, randn, clamp, adam, group, playButton, tex, demo, init, pointer, motion, scene };
+  return { reduce, lut, COLORS, rgba, theme, initTheme, setup, animate, local, randn, clamp, adam, group, playButton, tex, demo, init, pointer, motion, scene };
 })();
 
 /* ── Mobile navigation ── */
@@ -323,4 +359,17 @@ window.addEventListener('DOMContentLoaded', Lab.init);
   const set = () => document.body.classList.toggle('scrolled', window.scrollY > 40);
   set();
   window.addEventListener('scroll', set, { passive: true });
+})();
+
+// scroll progress line in the header
+(() => {
+  const bar = document.querySelector('.scroll-progress');
+  if (!bar) return;
+  const set = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.setProperty('--progress', max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0);
+  };
+  set();
+  addEventListener('scroll', set, { passive: true });
+  addEventListener('resize', set);
 })();

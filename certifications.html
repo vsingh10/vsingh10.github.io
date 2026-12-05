@@ -5,8 +5,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Credentials · Vishal Singh · Scientific Machine Learning</title>
-  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, physics-informed neural networks, neural operators and LLM agents for healthcare. Every page has a live experiment." />
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
   <meta name="theme-color" content="#0b0c10" />
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -22,6 +23,7 @@
   <div class="backdrop-scrim" aria-hidden="true"></div>
 
   <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
@@ -36,6 +38,9 @@
         <a href="certifications.html" aria-current="page">Credentials</a>
         <a href="contact.html">Contact</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
   </header>
 
@@ -49,21 +54,70 @@
       </div>
     </header>
 
-    <section class="section wrap ">
-      <h2 class="section-label">Certificates</h2>
-      <div class="section-body">
-        <ul class="certs">
-          <li><span class="cert-idx mono">01</span><span class="cert-name">LLM Engineering</span><span class="cert-issuer">Ed Donner · Udemy · Dec 2025</span></li>
-          <li><span class="cert-idx mono">02</span><span class="cert-name">Introduction to Julia</span><span class="cert-issuer">Julia Academy · Jul 2024</span></li>
-          <li><span class="cert-idx mono">03</span><span class="cert-name">Neural Networks and Deep Learning</span><span class="cert-issuer">DeepLearning.AI · Coursera · Jan 2024</span></li>
-          <li><span class="cert-idx mono">04</span><span class="cert-name">Machine Learning</span><span class="cert-issuer">DeepLearning.AI · Coursera · Oct 2023</span></li>
-          <li><span class="cert-idx mono">05</span><span class="cert-name">Mathematics for Machine Learning</span><span class="cert-issuer">DeepLearning.AI · Coursera · Jul 2023</span></li>
-          <li><span class="cert-idx mono">06</span><span class="cert-name">Introduction to Python</span><span class="cert-issuer">Coding Ninjas · Nov 2022</span></li>
-          <li><span class="cert-idx mono">07</span><span class="cert-name">Image Processing Onramp</span><span class="cert-issuer">MathWorks · Oct 2022</span></li>
-          <li><span class="cert-idx mono">08</span><span class="cert-name">MATLAB Fundamentals</span><span class="cert-issuer">MathWorks · Aug 2022</span></li>
-          <li><span class="cert-idx mono">09</span><span class="cert-name">MATLAB Onramp</span><span class="cert-issuer">MathWorks · Jul 2022</span></li>
-        </ul>
-      </div>
+    <section class="wrap cards project-cards cert-cards">
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/llm-engineering.jpg" target="_blank" rel="noopener" aria-label="View the AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents certificate"><img src="assets/cert/web/llm-engineering.jpg" alt="AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents certificate from Udemy" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">01</span><span class="cert-date mono">Dec 2025</span></div>
+          <h3 class="card-title">AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents</h3>
+          <p>Ligency &amp; Ed Donner · Udemy</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/llm-engineering.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://ude.my/UC-e8469fb3-fd82-46d0-a644-36d1dee6fa76" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/julia-intro.jpg" target="_blank" rel="noopener" aria-label="View the Introduction to Julia certificate"><img src="assets/cert/web/julia-intro.jpg" alt="Introduction to Julia certificate from Julia Academy" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">02</span><span class="cert-date mono">Jul 2024</span></div>
+          <h3 class="card-title">Introduction to Julia</h3>
+          <p>Julia Academy</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/julia-intro.jpg" target="_blank" rel="noopener">View ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/neural-networks-deep-learning.jpg" target="_blank" rel="noopener" aria-label="View the Neural Networks and Deep Learning certificate"><img src="assets/cert/web/neural-networks-deep-learning.jpg" alt="Neural Networks and Deep Learning certificate from Coursera" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">03</span><span class="cert-date mono">Jan 2024</span></div>
+          <h3 class="card-title">Neural Networks and Deep Learning</h3>
+          <p>DeepLearning.AI · Coursera</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/neural-networks-deep-learning.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://coursera.org/verify/X24D36ZAR4L9" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/machine-learning.jpg" target="_blank" rel="noopener" aria-label="View the Machine Learning certificate"><img src="assets/cert/web/machine-learning.jpg" alt="Machine Learning certificate from Coursera" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">04</span><span class="cert-date mono">Oct 2023</span></div>
+          <h3 class="card-title">Machine Learning</h3>
+          <p>DeepLearning.AI · Coursera</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/machine-learning.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://coursera.org/verify/specialization/FY8UARXR7HAP" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/math-for-ml.jpg" target="_blank" rel="noopener" aria-label="View the Mathematics for Machine Learning certificate"><img src="assets/cert/web/math-for-ml.jpg" alt="Mathematics for Machine Learning certificate from Coursera" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">05</span><span class="cert-date mono">Jul 2023</span></div>
+          <h3 class="card-title">Mathematics for Machine Learning</h3>
+          <p>DeepLearning.AI · Coursera</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/math-for-ml.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://coursera.org/verify/specialization/6LFHANRJ34B9" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/python-intro.jpg" target="_blank" rel="noopener" aria-label="View the Introduction to Python certificate"><img src="assets/cert/web/python-intro.jpg" alt="Introduction to Python certificate from Coding Ninjas" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">06</span><span class="cert-date mono">Nov 2022</span></div>
+          <h3 class="card-title">Introduction to Python</h3>
+          <p>Coding Ninjas</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/python-intro.jpg" target="_blank" rel="noopener">View ↗</a><a class="card-link" href="https://certificate.codingninjas.com/verify/07e3aa4bb5a94391" target="_blank" rel="noopener">Verify ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/image-processing-onramp.jpg" target="_blank" rel="noopener" aria-label="View the Image Processing Onramp certificate"><img src="assets/cert/web/image-processing-onramp.jpg" alt="Image Processing Onramp certificate from MathWorks" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">07</span><span class="cert-date mono">Oct 2022</span></div>
+          <h3 class="card-title">Image Processing Onramp</h3>
+          <p>MathWorks</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/image-processing-onramp.jpg" target="_blank" rel="noopener">View ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/matlab-fundamentals.jpg" target="_blank" rel="noopener" aria-label="View the MATLAB Fundamentals certificate"><img src="assets/cert/web/matlab-fundamentals.jpg" alt="MATLAB Fundamentals certificate from MathWorks" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">08</span><span class="cert-date mono">Aug 2022</span></div>
+          <h3 class="card-title">MATLAB Fundamentals</h3>
+          <p>MathWorks</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/matlab-fundamentals.jpg" target="_blank" rel="noopener">View ↗</a></div>
+        </article>
+        <article class="card cert-card">
+          <a class="card-media cert-media" href="assets/cert/web/matlab-onramp.jpg" target="_blank" rel="noopener" aria-label="View the MATLAB Onramp certificate"><img src="assets/cert/web/matlab-onramp.jpg" alt="MATLAB Onramp certificate from MathWorks" loading="lazy" decoding="async" /></a>
+          <div class="card-top"><span class="card-num">09</span><span class="cert-date mono">Jul 2022</span></div>
+          <h3 class="card-title">MATLAB Onramp</h3>
+          <p>MathWorks</p>
+          <div class="cert-links"><a class="card-link" href="assets/cert/web/matlab-onramp.jpg" target="_blank" rel="noopener">View ↗</a></div>
+        </article>
     </section>
   </main>
 
@@ -73,7 +127,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Vishal Singh · Every simulation on this site runs live in your browser.</p>
+      <p>© 2026 Vishal Singh</p>
       <ul class="social">
         <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>

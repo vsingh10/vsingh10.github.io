@@ -35,6 +35,7 @@ Lab.demo('optim', (root) => {
     const W = Math.max(2, Math.round(S.w / 2)), H = Math.max(2, Math.round(S.h / 2));
     land = document.createElement('canvas'); land.width = W; land.height = H;
     const c = land.getContext('2d'), im = c.createImageData(W, H), lut = Lab.lut('viridis');
+    const bg = Lab.COLORS.bg;   // the landscape fades into the page colour, dark or light
     for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
       const [x, y] = toWorld(i * 2, j * 2);
       const v = Math.log(1 + f(x, y)) / 8, vc = Lab.clamp(v, 0, 1);
@@ -42,7 +43,8 @@ Lab.demo('optim', (root) => {
       const fade = Math.pow(1 - vc, 1.8);
       const a = 0.05 + 0.5 * fade + band * (0.1 + 0.55 * fade);
       const ci = Math.round(vc * 255) * 3, k = (j * W + i) * 4;
-      im.data[k] = lut[ci] * a; im.data[k + 1] = lut[ci + 1] * a; im.data[k + 2] = lut[ci + 2] * a; im.data[k + 3] = 255;
+      for (let ch = 0; ch < 3; ch++) im.data[k + ch] = bg[ch] + (lut[ci + ch] - bg[ch]) * a;
+      im.data[k + 3] = 255;
     }
     c.putImageData(im, 0, 0);
     trails = document.createElement('canvas');
@@ -95,6 +97,7 @@ Lab.demo('optim', (root) => {
   }
 
   S.onresize = () => { bake(); };
+  document.addEventListener('lab:theme', bake);
   bake();
   Lab.scene(root, (dt, t, skipDraw) => {
     if (!land) bake();

@@ -5,8 +5,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact · Vishal Singh · Scientific Machine Learning</title>
-  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, physics-informed neural networks, neural operators and LLM agents for healthcare. Every page has a live experiment." />
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
   <meta name="theme-color" content="#0b0c10" />
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -22,6 +23,7 @@
   <div class="backdrop-scrim" aria-hidden="true"></div>
 
   <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
@@ -36,6 +38,9 @@
         <a href="certifications.html">Credentials</a>
         <a href="contact.html" aria-current="page">Contact</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
   </header>
 
@@ -76,7 +81,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Vishal Singh · Every simulation on this site runs live in your browser.</p>
+      <p>© 2026 Vishal Singh</p>
       <ul class="social">
         <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>

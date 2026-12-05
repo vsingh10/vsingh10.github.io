@@ -73,8 +73,9 @@ def page(key, body):
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{title}</title>
-  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, physics-informed neural networks, neural operators and LLM agents for healthcare. Every page has a live experiment." />
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
   <meta name="theme-color" content="#0b0c10" />
+  <script>try{{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}}catch(e){{}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -88,6 +89,7 @@ def page(key, body):
   <a class="skip" href="#main">Skip to content</a>
 {backdrop}
   <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
@@ -96,6 +98,9 @@ def page(key, body):
       <nav class="site-nav" id="site-nav" aria-label="Main">
 {links}
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
   </header>
 
@@ -109,7 +114,7 @@ def page(key, body):
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Vishal Singh · Every simulation on this site runs live in your browser.</p>
+      <p>© 2026 Vishal Singh</p>
       <ul class="social">
         <li><a href="{GITHUB}" {EXT}><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
         <li><a href="{LINKEDIN}" {EXT}><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
@@ -206,10 +211,11 @@ home = f'''
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="kicker">Scientific Machine Learning · Computational Mechanics</p>
+          <p class="kicker">Scientific Machine Learning · LLMs &amp; AI Agents</p>
           <h1 class="hero-name">Vishal <em>Singh</em></h1>
-          <p class="lede">I build machine learning that respects physics: physics-informed networks and neural
-            operators for mechanics and metamaterial design, and AI agents that make healthcare data more reliable.</p>
+          <p class="lede">I build physics-aware AI: scientific ML models for mechanics and metamaterial design, and
+            LLMs and AI agents that put that knowledge to work in science and engineering. My experience spans academic
+            research, engineering, healthcare and industrial software.</p>
           <div class="actions">
             <a href="assets/Vishal_Resume.pdf" class="btn" download>Download CV</a>
             <a href="research.html" class="btn btn-ghost">Research</a>
@@ -220,9 +226,9 @@ home = f'''
             <a href="mailto:{EMAIL}" class="btn-icon" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
           </div>
           <ul class="hero-now mono" aria-label="Currently">
-            <li>M.Sc. Computational Modeling · TU Dresden</li>
-            <li>SciML Intern · IISc &amp; IIITDM Kancheepuram</li>
-            <li>Dresden, Germany</li>
+            <li class="is-active">M.Sc. Computational Modeling and Simulation at TU Dresden</li>
+            <li class="is-active">SciML researcher at AIMS Lab, IIITDM</li>
+            <li>Based in Dresden, Germany</li>
           </ul>
         </div>
         <figure class="hero-portrait">
@@ -264,7 +270,7 @@ about = f'''
       <div class="ph-text">
         <p class="kicker"><span class="mono">§02</span> About</p>
         <h2 class="ph-title">A mechanical engineer turned <em>ML researcher.</em></h2>
-        <p class="lede">I started with continuum mechanics and ended up training neural networks to solve PDEs. The bridge between physics and data is where I’m most at home.</p>
+        <p class="lede">From continuum mechanics to training neural networks that solve PDEs, always on the bridge between physics and data.</p>
       </div>
     </header>
 ''' + f'''
@@ -272,11 +278,13 @@ about = f'''
       <div class="about-col">
         <h2 class="section-label">Background</h2>
         <div class="section-body">
-        <p class="prose-lg">B.E. in Mechanical Engineering from <a href="https://www.thapar.edu/" {EXT}>Thapar Institute of
-          Engineering and Technology</a> (CGPA 9.00/10, top 10%), now an M.Sc. student in Computational Modeling and
-          Simulation at <a href="https://tu-dresden.de/" {EXT}>TU Dresden</a>, with part-time SciML research at IISc’s NMCAD
-          Lab and IIITDM’s AIMS Lab. Before Dresden I spent a year as a Junior Data Scientist building LLM agents for
-          healthcare in the SBX group. I’m equally at home pushing a paper through review or shipping an agent to production.</p>
+        <p class="prose-lg">Currently an <strong>M.Sc. student in Computational Modeling and Simulation at
+          <a href="https://tu-dresden.de/" {EXT}>TU Dresden</a></strong> and a <strong>part-time SciML researcher at
+          IIITDM Kancheepuram’s AIMS Lab</strong>, working where physics meets machine learning: scientific ML models,
+          LLMs and AI agents for science and engineering. The path here runs through a B.E. in Mechanical Engineering at
+          <a href="https://www.thapar.edu/" {EXT}>Thapar Institute of Engineering and Technology</a> (CGPA 9.00/10,
+          top 10%) and a year shipping LLM agents for healthcare in production. That mix is the edge: writing down the
+          governing equations, training the model and putting it in front of real users.</p>
         </div>
       </div>
       <div class="about-col">
@@ -308,33 +316,85 @@ courses = ['Artificial Intelligence', 'Advanced Calculus', 'Linear Algebra', 'Co
            'Deep Learning', 'Computer Vision', 'Julia for Machine Learning', 'AI for Science and Engineering',
            'LLM Engineering', 'Introduction to Software Engineering']
 
+# Coursework, grouped by degree. Add TU Dresden modules to `msc_courses` as you take them;
+# a group with no courses is left out of the page.
+msc_courses = ['High Performance Computing', 'Machine Learning', 'Stochastic Modeling and Simulation',
+               'Computational Fluid Dynamics', 'Finite Element Methods', 'Scientific Software Engineering',
+               'Advanced Topics in Finite Element Analysis', 'Multi-Body Dynamics', 'Multifield Problems',
+               'Digitization and Data Analytics', 'Computer Vision', 'Practical Aspects of Simulation',
+               'Introduction to Computational Aerodynamics']
+
+degrees = [
+    dict(key='msc', badge='M.Sc.', dates='Oct 2026 – present',
+         title='<span class="deg-name">Master of Science,</span> Computational Modeling and Simulation',
+         school='Technische Universität Dresden, Germany', url='https://tu-dresden.de/',
+         logo=('assets/logos/tud-logo-vertical.png', 'assets/logos/tud-logo.png'),
+         note='Track: <strong>Computational Engineering</strong>',
+         highlights=[], courses=msc_courses),
+    dict(key='be', badge='B.E.', dates='Aug 2021 – Jul 2025',
+         title='<span class="deg-name">Bachelor of Engineering,</span> Mechanical Engineering',
+         school='Thapar Institute of Engineering &amp; Technology, Patiala', url='https://www.thapar.edu/',
+         logo=('assets/logos/thapar-logo-vertical.png', 'assets/logos/thapar-logo.png'),  # (rotated spine, upright for phones)
+         note='<span class="big-num">9.00</span> / 10 CGPA · overall 90%',
+         highlights=['Top 10% of department', '2× Dean’s Merit List', 'Two Merit Scholarships',
+                     'Capstone: Semi-autonomous water-cleaning robot'],
+         courses=courses),
+]
+
+extracurricular = [
+    ('Nov 2022 – Oct 2023', 'Air Wing Cadet', 'National Cadet Corps (NCC)', ''),
+    ('Feb 2022 – Mar 2024', 'SOMIE', 'Society of Mechanical and Industrial Engineers',
+     'Organised technical workshops and seminars.'),
+    ('Nov 2022 – Mar 2024', 'MARS', 'Mechatronics and Robotics Society',
+     'Robotics projects, workshops and events.'),
+]
+
+
+def light(src):
+    """the light-theme twin of a recoloured logo: name.png -> name-light.png"""
+    return src[:-4] + '-light.png'
+
+
+def degree_html(d):
+    hl = ('\n            <ul class="deg-hl">' + ''.join(f'<li>{h}</li>' for h in d['highlights']) + '</ul>') if d['highlights'] else ''
+    cw = ''
+    if d['courses']:
+        cw = f'''
+          <div class="deg-courses">
+            <p class="deg-sub mono">Coursework <span>{len(d['courses'])}</span></p>
+            <ul class="deg-chips">{''.join(f'<li>{c}</li>' for c in d['courses'])}</ul>
+          </div>'''
+    spine, has_logo = '', ''
+    if d.get('logo'):
+        vertical, upright = d['logo']
+        has_logo = ' has-logo'
+        spine = f'''
+          <a class="deg-spine" href="{d['url']}" {EXT}><picture class="on-dark">
+            <source media="(max-width: 900px)" srcset="{upright}" />
+            <img src="{vertical}" alt="{d['school']} logo" loading="lazy" />
+          </picture><picture class="on-light">
+            <source media="(max-width: 900px)" srcset="{light(upright)}" />
+            <img src="{light(vertical)}" alt="{d['school']} logo" loading="lazy" />
+          </picture></a>'''
+    return f'''        <article class="deg deg-{d['key']}{has_logo}">{spine}
+          <div class="deg-info">
+            <div class="deg-top"><span class="deg-badge mono">{d['badge']}</span><span class="deg-dates mono">{d['dates']}</span></div>
+            <h3 class="deg-title">{d['title']}</h3>
+            <p class="entry-org"><a href="{d['url']}" {EXT}>{d['school']}</a></p>
+            <p class="deg-note">{d['note']}</p>{hl}
+          </div>{cw}
+        </article>'''
+
+
 education = head(3, 'Education', 'Foundation in <em>rigor and curiosity.</em>',
-                 'Mechanical engineering taught me to model the physical world; computational engineering at TU Dresden is teaching me to simulate it.') \
-    + section('Degrees', f'''        <div class="entries">
-        <article class="entry">
-          <p class="entry-meta">Oct 2026 – Present</p>
-          <div>
-            <h3 class="entry-title">M.Sc. in Computational Modeling and Simulation</h3>
-            <p class="entry-org"><a href="https://tu-dresden.de/" {EXT}>Technische Universität Dresden, Germany</a></p>
-            <p class="entry-note">Track: Computational Engineering</p>
-          </div>
-        </article>
-        <article class="entry">
-          <p class="entry-meta">Aug 2021 – Jul 2025</p>
-          <div>
-            <h3 class="entry-title">B.E. in Mechanical Engineering</h3>
-            <p class="entry-org"><a href="https://www.thapar.edu/" {EXT}>Thapar Institute of Engineering &amp; Technology, Patiala</a></p>
-            <p class="entry-note"><span class="big-num">9.00</span> / 10 CGPA · Top 10% of department · 2× Dean’s Merit List</p>
-          </div>
-        </article>
-        </div>''') \
-    + section('Academic', '        ' + ul(['B.E. Mechanical Engineering, CGPA 9.00/10, overall 90%',
-                                           'Top 10% of department; 2× Dean’s Merit List; two Merit Scholarships',
-                                           'Final-year capstone: a semi-autonomous water-cleaning robot'])) \
-    + section('Extracurricular', '        ' + ul(['Air Wing Cadet, National Cadet Corps (NCC), Nov 2022 to Oct 2023',
-                                                  'Society of Mechanical and Industrial Engineers (SOMIE): organised technical workshops and seminars, Feb 2022 to Mar 2024',
-                                                  'Mechatronics and Robotics Society (MARS): robotics projects, workshops and events, Nov 2022 to Mar 2024'])) \
-    + section('B.E. coursework', '        ' + ul(courses, 'columns'))
+                 'Mechanical engineering laid the foundation for modelling the physical world; computational engineering at TU Dresden adds the tools to simulate it.') \
+    + section('Degrees', '        <div class="deg-list">\n' + '\n'.join(degree_html(d) for d in degrees) + '\n        </div>') \
+    + section('Extracurricular', '        <div class="cards extra-cards">\n' + '\n'.join(
+        f'''          <article class="card">
+            <p class="card-num">{dt}</p>
+            <h3 class="card-title">{t}</h3>
+            <p class="extra-org">{org}</p>{f'<p>{txt}</p>' if txt else ''}
+          </article>''' for dt, t, org, txt in extracurricular) + '\n        </div>')
 
 # ───────────────────────── EXPERIENCE ─────────────────────────
 jobs = [
@@ -380,10 +440,51 @@ jobs = [
 ]
 
 
+# Organisation logos for Experience, matched on text in the org line: (match, file in assets/logos/exp/, name).
+# Files listed in seal_logos are detailed round seals and are drawn larger than wordmarks.
+job_logos = [
+    ('DIX Systems', 'dix.png', 'DIX Systems Labs'),
+    ('Vikasietum', 'vikasietum.png', 'Vikasietum Technology'),
+    ('Indian Institute of Science', 'iisc.png', 'Indian Institute of Science'),
+    ('JuliaHub', 'juliahub.png', 'JuliaHub'),
+    ('Samsung', 'samsung.png', 'Samsung Research'),
+    ('Thapar', 'thapar.png', 'Thapar Institute of Engineering and Technology'),
+    ('Polytechnique', 'polytechnique.png', 'Polytechnique Montréal'),
+    ('IIT Delhi', 'iitd.png', 'IIT Delhi'),
+]
+seal_logos = {'iisc.png', 'iitd.png'}
+
+# Organisation websites for Experience: (exact text in the org line to link, url). The logo links to the first match.
+job_sites = [
+    ('DIX Systems Labs', 'https://www.sbx-india.com/'),
+    ('Vikasietum Technology', 'https://vikasietum.com/'),
+    ('SBX Group', 'https://sbx-corp.com/'),
+    ('SBX Corp.', 'https://sbx-corp.com/'),
+    ('Indian Institute of Science', 'https://iisc.ac.in/'),
+    ('IIITDM Kancheepuram', 'https://www.iiitdm.ac.in/'),
+    ('JuliaHub', 'https://juliahub.com/'),
+    ('Samsung R&amp;D Institute', 'https://research.samsung.com/sri-b'),
+    ('Thapar Institute of Engineering and Technology', 'https://www.thapar.edu/'),
+    ('École Polytechnique de Montréal', 'https://www.polymtl.ca/'),
+    ('IIT Delhi', 'https://home.iitd.ac.in/'),
+]
+
+
 def job_html(d, r, o, desc, b, t, stat):
     stat_html = f'<p class="stat"><span class="big-num">{stat[0]}</span>{stat[1]}</p>' if stat else ''
+    logo = next((''.join(f'''<img class="entry-logo {cls}{' is-seal' if f in seal_logos else ''}" src="assets/logos/exp/{src}" alt="{n} logo" loading="lazy" />'''
+                         for cls, src in (('on-dark', f), ('on-light', light(f))))
+                 for m, f, n in job_logos if m in o), '')
+    sites = [(n, u) for n, u in job_sites if n in o]
+    for n, u in sites:
+        o = o.replace(n, f'<a href="{u}" {EXT}>{n}</a>', 1)
+    if logo:
+        logo = f'''
+            <a class="entry-logo-link" href="{sites[0][1]}" {EXT}>{logo}</a>''' if sites else '\n            ' + logo
     return f'''        <article class="entry exp-entry">
-          <p class="entry-meta">{d}</p>
+          <div class="entry-side">
+            <p class="entry-meta">{d}</p>{logo}
+          </div>
           <div>
             <h3 class="entry-title">{r}</h3>
             <p class="entry-org">{o}</p>
@@ -397,7 +498,7 @@ def job_html(d, r, o, desc, b, t, stat):
 
 
 experience = head(4, 'Experience', 'Eight roles across <em>research labs and industry.</em>',
-                  'From turbine-blade boundary layers at IIT Delhi to LLM agents for hospitals.') \
+                  'From neural operators for fluid flow, through physics-informed networks, surrogate models and diffusion models, to LLM agents shipped in production.') \
     + section('Positions', '        <div class="entries">\n' + '\n'.join(job_html(*j) for j in jobs) + '\n        </div>')
 
 # ───────────────────────── RESEARCH ─────────────────────────
@@ -435,7 +536,7 @@ def pubs(items):
 
 
 research = head(5, 'Research', 'Papers, patents and <em>book chapters.</em>',
-                f'Physics-informed learning, neural operators, metamaterial design and AI for healthcare. The complete list lives on <a href="{SCHOLAR}" {EXT}>Google Scholar</a>.') \
+                f'Scientific machine learning and AI agents for engineering and healthcare. The complete list lives on <a href="{SCHOLAR}" {EXT}>Google Scholar</a>.') \
     + section('Research interests', interests_html) \
     + section('Journal articles &amp; preprints', pubs([
         ('Physics-Informed Neural Network for Solving a One-Dimensional Solid Mechanics Problem',
@@ -489,10 +590,23 @@ projects_data = [
      'Physics-informed network modelling Type 1 diabetes glucose dynamics, presented at AICOMAS 2025, the basis for the Pseudo-Artificial Pancreas patent in preparation.',
      ['PINN', 'PyTorch', 'Healthcare'], ('AICOMAS 2025', None)),
 ]
+# Project images, by title: (file in assets/projects/, alt text, fit). 'contain' keeps wide figures uncropped.
+project_media = {
+    'Jupiter Chatbot': ('jupiter-chatbot.png', 'Jupiter Chatbot answering a user’s greeting in its Streamlit chat interface', 'cover'),
+    'Breast Cancer Prediction Web App': ('breast-cancer-app.png', 'Breast Cancer Predictor app showing a radar chart of tumour features and a benign prediction at 58% probability', 'cover'),
+    'Semi-Autonomous Water Cleaning Robot': ('water-cleaning-robot.jpg', 'CAD model of the twin-hull water cleaning robot with collector and two propellers', 'cover'),
+    'FNO: Flow in Porous Media': ('fno-porous-media.gif', 'Animated Fourier Neural Operator prediction, ground truth and absolute error for flow in porous media', 'contain'),
+    'Apple Stock Prediction with GPR': ('apple-stock-gpr.png', 'Apple stock price from 2010 to 2021 used to train the Gaussian process model', 'contain'),
+}
 cards = []
 for i, (t, d, tg, (ltext, href)) in enumerate(projects_data, 1):
     link = f'<a class="card-link" href="{href}" {EXT}>{ltext} ↗</a>' if href else f'<span class="card-link muted">{ltext}</span>'
-    cards.append(f'''        <article class="card">
+    media = ''
+    if t in project_media:
+        src, alt, fit = project_media[t]
+        media = f'''
+          <figure class="card-media fit-{fit}"><img src="assets/projects/{src}" alt="{alt}" loading="lazy" decoding="async" /></figure>'''
+    cards.append(f'''        <article class="card">{media}
           <div class="card-top"><span class="card-num">{i:02d}</span></div>
           <h3 class="card-title">{t}</h3>
           <p>{d}</p>
@@ -501,10 +615,10 @@ for i, (t, d, tg, (ltext, href)) in enumerate(projects_data, 1):
         </article>''')
 
 
-projects = head(6, 'Projects', 'Things I built and <em>actually shipped.</em>',
+projects = head(6, 'Projects', 'Built and <em>actually shipped.</em>',
                 'LLM apps, ML web apps, neural operators and a robot: the kind of code that touches real users or real physics.') \
     + f'''
-    <section class="wrap cards">
+    <section class="wrap cards project-cards">
 {chr(10).join(cards)}
     </section>
 '''
@@ -529,22 +643,53 @@ achievements = head(7, 'Achievements', 'A handful of <em>well-earned milestones.
         </article>''' for m, t, d in ach) + '\n        </div>')
 
 # ───────────────────────── CERTIFICATIONS ─────────────────────────
+# Certificates: (name, issuer, date, image in assets/cert/web/ or None, verification url or None)
 certs = [
-    ('LLM Engineering', 'Ed Donner · Udemy', 'Dec 2025'),
-    ('Introduction to Julia', 'Julia Academy', 'Jul 2024'),
-    ('Neural Networks and Deep Learning', 'DeepLearning.AI · Coursera', 'Jan 2024'),
-    ('Machine Learning', 'DeepLearning.AI · Coursera', 'Oct 2023'),
-    ('Mathematics for Machine Learning', 'DeepLearning.AI · Coursera', 'Jul 2023'),
-    ('Introduction to Python', 'Coding Ninjas', 'Nov 2022'),
-    ('Image Processing Onramp', 'MathWorks', 'Oct 2022'),
-    ('MATLAB Fundamentals', 'MathWorks', 'Aug 2022'),
-    ('MATLAB Onramp', 'MathWorks', 'Jul 2022'),
+    ('AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents', 'Ligency &amp; Ed Donner · Udemy', 'Dec 2025',
+     'llm-engineering.jpg', 'https://ude.my/UC-e8469fb3-fd82-46d0-a644-36d1dee6fa76'),
+    ('Introduction to Julia', 'Julia Academy', 'Jul 2024', 'julia-intro.jpg', None),
+    ('Neural Networks and Deep Learning', 'DeepLearning.AI · Coursera', 'Jan 2024',
+     'neural-networks-deep-learning.jpg', 'https://coursera.org/verify/X24D36ZAR4L9'),
+    ('Machine Learning', 'DeepLearning.AI · Coursera', 'Oct 2023',
+     'machine-learning.jpg', 'https://coursera.org/verify/specialization/FY8UARXR7HAP'),
+    ('Mathematics for Machine Learning', 'DeepLearning.AI · Coursera', 'Jul 2023',
+     'math-for-ml.jpg', 'https://coursera.org/verify/specialization/6LFHANRJ34B9'),
+    ('Introduction to Python', 'Coding Ninjas', 'Nov 2022',
+     'python-intro.jpg', 'https://certificate.codingninjas.com/verify/07e3aa4bb5a94391'),
+    ('Image Processing Onramp', 'MathWorks', 'Oct 2022', 'image-processing-onramp.jpg', None),
+    ('MATLAB Fundamentals', 'MathWorks', 'Aug 2022', 'matlab-fundamentals.jpg', None),
+    ('MATLAB Onramp', 'MathWorks', 'Jul 2022', 'matlab-onramp.jpg', None),
 ]
+
+
+def cert_card(i, n, s, d, img, verify):
+    if img:
+        media = f'''
+          <a class="card-media cert-media" href="assets/cert/web/{img}" {EXT} aria-label="View the {n} certificate"><img src="assets/cert/web/{img}" alt="{n} certificate from {s.split(' · ')[-1]}" loading="lazy" decoding="async" /></a>'''
+    else:
+        media = f'''
+          <div class="card-media cert-media cert-blank" aria-hidden="true"><span class="mono">{s.split(' · ')[-1]}</span></div>'''
+    links = []
+    if img:
+        links.append(f'<a class="card-link" href="assets/cert/web/{img}" {EXT}>View ↗</a>')
+    if verify:
+        links.append(f'<a class="card-link" href="{verify}" {EXT}>Verify ↗</a>')
+    links_html = f'<div class="cert-links">{"".join(links)}</div>' if links else ''
+    return f'''        <article class="card cert-card">{media}
+          <div class="card-top"><span class="card-num">{i:02d}</span><span class="cert-date mono">{d}</span></div>
+          <h3 class="card-title">{n}</h3>
+          <p>{s}</p>
+          {links_html}
+        </article>'''
+
+
 certifications = head(8, 'Credentials', 'Verified courses and <em>formal stamps.</em>',
                       'Courses that closed gaps, from MATLAB Onramp to LLM engineering.') \
-    + section('Certificates', '        <ul class="certs">\n' + '\n'.join(
-        f'          <li><span class="cert-idx mono">{i:02d}</span><span class="cert-name">{n}</span><span class="cert-issuer">{s} · {d}</span></li>'
-        for i, (n, s, d) in enumerate(certs, 1)) + '\n        </ul>')
+    + f'''
+    <section class="wrap cards project-cards cert-cards">
+{chr(10).join(cert_card(i, *c) for i, c in enumerate(certs, 1))}
+    </section>
+'''
 
 # ───────────────────────── CONTACT ─────────────────────────
 

@@ -5,8 +5,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects · Vishal Singh · Scientific Machine Learning</title>
-  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, physics-informed neural networks, neural operators and LLM agents for healthcare. Every page has a live experiment." />
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
   <meta name="theme-color" content="#0b0c10" />
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -22,6 +23,7 @@
   <div class="backdrop-scrim" aria-hidden="true"></div>
 
   <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
@@ -36,6 +38,9 @@
         <a href="certifications.html">Credentials</a>
         <a href="contact.html">Contact</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
   </header>
 
@@ -44,13 +49,14 @@
     <header class="page-head wrap">
       <div class="ph-text">
         <p class="kicker"><span class="mono">§06</span> Projects</p>
-        <h1>Things I built and <em>actually shipped.</em></h1>
+        <h1>Built and <em>actually shipped.</em></h1>
         <p class="lede">LLM apps, ML web apps, neural operators and a robot: the kind of code that touches real users or real physics.</p>
       </div>
     </header>
 
-    <section class="wrap cards">
+    <section class="wrap cards project-cards">
         <article class="card">
+          <figure class="card-media fit-cover"><img src="assets/projects/jupiter-chatbot.png" alt="Jupiter Chatbot answering a user’s greeting in its Streamlit chat interface" loading="lazy" decoding="async" /></figure>
           <div class="card-top"><span class="card-num">01</span></div>
           <h3 class="card-title">Jupiter Chatbot</h3>
           <p>Context-aware AI assistant for fintech queries, answering from Jupiter.Money’s official content. Streamlit UI with conversation memory and brand-aligned prompt engineering. Aug 2025.</p>
@@ -58,6 +64,7 @@
           <a class="card-link" href="https://jupiterchatbot.streamlit.app/" target="_blank" rel="noopener">Live app ↗</a>
         </article>
         <article class="card">
+          <figure class="card-media fit-cover"><img src="assets/projects/breast-cancer-app.png" alt="Breast Cancer Predictor app showing a radar chart of tumour features and a benign prediction at 58% probability" loading="lazy" decoding="async" /></figure>
           <div class="card-top"><span class="card-num">02</span></div>
           <h3 class="card-title">Breast Cancer Prediction Web App</h3>
           <p>Streamlit app classifying breast cancer with logistic regression at 97% accuracy, with radar-chart visualisation and modular deployment from a serialised model and scaler. Jul–Sep 2025.</p>
@@ -65,6 +72,7 @@
           <a class="card-link" href="https://breastcancerpredictapp.streamlit.app/" target="_blank" rel="noopener">Live app ↗</a>
         </article>
         <article class="card">
+          <figure class="card-media fit-cover"><img src="assets/projects/water-cleaning-robot.jpg" alt="CAD model of the twin-hull water cleaning robot with collector and two propellers" loading="lazy" decoding="async" /></figure>
           <div class="card-top"><span class="card-num">03</span></div>
           <h3 class="card-title">Semi-Autonomous Water Cleaning Robot</h3>
           <p>Final-year capstone: designed and fabricated a river-cleaning robot with an ESP32 and BTS7960 control system; CAD modelling and Ansys simulations to optimise flow around the collector. Jan–Nov 2024.</p>
@@ -72,6 +80,7 @@
           <a class="card-link" href="https://sites.google.com/thapar.edu/rc-water-cleaning-robot/home" target="_blank" rel="noopener">Project site ↗</a>
         </article>
         <article class="card">
+          <figure class="card-media fit-contain"><img src="assets/projects/fno-porous-media.gif" alt="Animated Fourier Neural Operator prediction, ground truth and absolute error for flow in porous media" loading="lazy" decoding="async" /></figure>
           <div class="card-top"><span class="card-num">04</span></div>
           <h3 class="card-title">FNO: Flow in Porous Media</h3>
           <p>Fourier Neural Operator, PINO and DeepONet compared for porous-media flow at Polytechnique Montréal; FNO reached 89% accuracy.</p>
@@ -79,6 +88,7 @@
           <span class="card-link muted">MITACS 2024</span>
         </article>
         <article class="card">
+          <figure class="card-media fit-contain"><img src="assets/projects/apple-stock-gpr.png" alt="Apple stock price from 2010 to 2021 used to train the Gaussian process model" loading="lazy" decoding="async" /></figure>
           <div class="card-top"><span class="card-num">05</span></div>
           <h3 class="card-title">Apple Stock Prediction with GPR</h3>
           <p>Gaussian-process time-series model forecasting stock prices with uncertainty quantification, feature engineering and hyperparameter tuning, the same maths as Fig. 6. Jan–May 2022.</p>
@@ -101,7 +111,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Vishal Singh · Every simulation on this site runs live in your browser.</p>
+      <p>© 2026 Vishal Singh</p>
       <ul class="social">
         <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>

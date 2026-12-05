@@ -208,7 +208,7 @@ Lab.demo('ai4sci', (root) => {
     // neurons
     nodes.forEach((col, l) => col.forEach(([x, y], i) => {
       const a = 0.5 + 0.5 * Math.sin(t * 0.9 + l * 1.3 + i * 0.7);
-      ctx.fillStyle = 'rgb(11,12,16)'; ctx.strokeStyle = Lab.rgba(l === 0 ? teal : amber, 0.35 + 0.45 * a); ctx.lineWidth = 1.3;
+      ctx.fillStyle = Lab.rgba(Lab.COLORS.bg); ctx.strokeStyle = Lab.rgba(l === 0 ? teal : amber, 0.35 + 0.45 * a); ctx.lineWidth = 1.3;
       ctx.beginPath(); ctx.arc(x, y, 4.5, 0, TAU); ctx.fill(); ctx.stroke();
       ctx.fillStyle = Lab.rgba(l === 0 ? teal : amber, 0.25 + 0.6 * a);
       ctx.beginPath(); ctx.arc(x, y, 2, 0, TAU); ctx.fill();

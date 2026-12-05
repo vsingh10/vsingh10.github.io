@@ -92,7 +92,7 @@ Lab.demo('nn', (root) => {
       const g = ctx.createRadialGradient(x, y, 0, x, y, r * 4);
       g.addColorStop(0, Lab.rgba(col, 0.18 * m)); g.addColorStop(1, Lab.rgba(col, 0));
       ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r * 4, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = 'rgb(11,12,16)'; ctx.strokeStyle = Lab.rgba(col, 0.3 + 0.4 * m); ctx.lineWidth = 1.2;
+      ctx.fillStyle = Lab.rgba(Lab.COLORS.bg); ctx.strokeStyle = Lab.rgba(col, 0.3 + 0.4 * m); ctx.lineWidth = 1.2;
       ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
       ctx.fillStyle = Lab.rgba(col, 0.2 + 0.5 * m);
       ctx.beginPath(); ctx.arc(x, y, r * 0.5 * m, 0, Math.PI * 2); ctx.fill();

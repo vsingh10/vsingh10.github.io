@@ -5,8 +5,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vishal Singh · Scientific Machine Learning</title>
-  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, physics-informed neural networks, neural operators and LLM agents for healthcare. Every page has a live experiment." />
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
   <meta name="theme-color" content="#0b0c10" />
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -20,6 +21,7 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
@@ -34,6 +36,9 @@
         <a href="certifications.html">Credentials</a>
         <a href="contact.html">Contact</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
   </header>
 
@@ -44,10 +49,11 @@
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="kicker">Scientific Machine Learning · Computational Mechanics</p>
+          <p class="kicker">Scientific Machine Learning · LLMs &amp; AI Agents</p>
           <h1 class="hero-name">Vishal <em>Singh</em></h1>
-          <p class="lede">I build machine learning that respects physics: physics-informed networks and neural
-            operators for mechanics and metamaterial design, and AI agents that make healthcare data more reliable.</p>
+          <p class="lede">I build physics-aware AI: scientific ML models for mechanics and metamaterial design, and
+            LLMs and AI agents that put that knowledge to work in science and engineering. My experience spans academic
+            research, engineering, healthcare and industrial software.</p>
           <div class="actions">
             <a href="assets/Vishal_Resume.pdf" class="btn" download>Download CV</a>
             <a href="research.html" class="btn btn-ghost">Research</a>
@@ -58,9 +64,9 @@
             <a href="mailto:vishal.singh@mailbox.tu-dresden.de" class="btn-icon" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
           </div>
           <ul class="hero-now mono" aria-label="Currently">
-            <li>M.Sc. Computational Modeling · TU Dresden</li>
-            <li>SciML Intern · IISc &amp; IIITDM Kancheepuram</li>
-            <li>Dresden, Germany</li>
+            <li class="is-active">M.Sc. Computational Modeling and Simulation at TU Dresden</li>
+            <li class="is-active">SciML researcher at AIMS Lab, IIITDM</li>
+            <li>Based in Dresden, Germany</li>
           </ul>
         </div>
         <figure class="hero-portrait">
@@ -79,7 +85,7 @@
       <div class="ph-text">
         <p class="kicker"><span class="mono">§02</span> About</p>
         <h2 class="ph-title">A mechanical engineer turned <em>ML researcher.</em></h2>
-        <p class="lede">I started with continuum mechanics and ended up training neural networks to solve PDEs. The bridge between physics and data is where I’m most at home.</p>
+        <p class="lede">From continuum mechanics to training neural networks that solve PDEs, always on the bridge between physics and data.</p>
       </div>
     </header>
 
@@ -87,11 +93,13 @@
       <div class="about-col">
         <h2 class="section-label">Background</h2>
         <div class="section-body">
-        <p class="prose-lg">B.E. in Mechanical Engineering from <a href="https://www.thapar.edu/" target="_blank" rel="noopener">Thapar Institute of
-          Engineering and Technology</a> (CGPA 9.00/10, top 10%), now an M.Sc. student in Computational Modeling and
-          Simulation at <a href="https://tu-dresden.de/" target="_blank" rel="noopener">TU Dresden</a>, with part-time SciML research at IISc’s NMCAD
-          Lab and IIITDM’s AIMS Lab. Before Dresden I spent a year as a Junior Data Scientist building LLM agents for
-          healthcare in the SBX group. I’m equally at home pushing a paper through review or shipping an agent to production.</p>
+        <p class="prose-lg">Currently an <strong>M.Sc. student in Computational Modeling and Simulation at
+          <a href="https://tu-dresden.de/" target="_blank" rel="noopener">TU Dresden</a></strong> and a <strong>part-time SciML researcher at
+          IIITDM Kancheepuram’s AIMS Lab</strong>, working where physics meets machine learning: scientific ML models,
+          LLMs and AI agents for science and engineering. The path here runs through a B.E. in Mechanical Engineering at
+          <a href="https://www.thapar.edu/" target="_blank" rel="noopener">Thapar Institute of Engineering and Technology</a> (CGPA 9.00/10,
+          top 10%) and a year shipping LLM agents for healthcare in production. That mix is the edge: writing down the
+          governing equations, training the model and putting it in front of real users.</p>
         </div>
       </div>
       <div class="about-col">
@@ -171,7 +179,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Vishal Singh · Every simulation on this site runs live in your browser.</p>
+      <p>© 2026 Vishal Singh</p>
       <ul class="social">
         <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>

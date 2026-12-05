@@ -5,8 +5,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Education · Vishal Singh · Scientific Machine Learning</title>
-  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, physics-informed neural networks, neural operators and LLM agents for healthcare. Every page has a live experiment." />
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, LLMs and AI agents for science and engineering. Every page has a live experiment." />
   <meta name="theme-color" content="#0b0c10" />
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -22,6 +23,7 @@
   <div class="backdrop-scrim" aria-hidden="true"></div>
 
   <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
@@ -36,6 +38,9 @@
         <a href="certifications.html">Credentials</a>
         <a href="contact.html">Contact</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
     </div>
   </header>
 
@@ -45,28 +50,51 @@
       <div class="ph-text">
         <p class="kicker"><span class="mono">§03</span> Education</p>
         <h1>Foundation in <em>rigor and curiosity.</em></h1>
-        <p class="lede">Mechanical engineering taught me to model the physical world; computational engineering at TU Dresden is teaching me to simulate it.</p>
+        <p class="lede">Mechanical engineering laid the foundation for modelling the physical world; computational engineering at TU Dresden adds the tools to simulate it.</p>
       </div>
     </header>
 
     <section class="section wrap ">
       <h2 class="section-label">Degrees</h2>
       <div class="section-body">
-        <div class="entries">
-        <article class="entry">
-          <p class="entry-meta">Oct 2026 – Present</p>
-          <div>
-            <h3 class="entry-title">M.Sc. in Computational Modeling and Simulation</h3>
+        <div class="deg-list">
+        <article class="deg deg-msc has-logo">
+          <a class="deg-spine" href="https://tu-dresden.de/" target="_blank" rel="noopener"><picture class="on-dark">
+            <source media="(max-width: 900px)" srcset="assets/logos/tud-logo.png" />
+            <img src="assets/logos/tud-logo-vertical.png" alt="Technische Universität Dresden, Germany logo" loading="lazy" />
+          </picture><picture class="on-light">
+            <source media="(max-width: 900px)" srcset="assets/logos/tud-logo-light.png" />
+            <img src="assets/logos/tud-logo-vertical-light.png" alt="Technische Universität Dresden, Germany logo" loading="lazy" />
+          </picture></a>
+          <div class="deg-info">
+            <div class="deg-top"><span class="deg-badge mono">M.Sc.</span><span class="deg-dates mono">Oct 2026 – present</span></div>
+            <h3 class="deg-title"><span class="deg-name">Master of Science,</span> Computational Modeling and Simulation</h3>
             <p class="entry-org"><a href="https://tu-dresden.de/" target="_blank" rel="noopener">Technische Universität Dresden, Germany</a></p>
-            <p class="entry-note">Track: Computational Engineering</p>
+            <p class="deg-note">Track: <strong>Computational Engineering</strong></p>
+          </div>
+          <div class="deg-courses">
+            <p class="deg-sub mono">Coursework <span>13</span></p>
+            <ul class="deg-chips"><li>High Performance Computing</li><li>Machine Learning</li><li>Stochastic Modeling and Simulation</li><li>Computational Fluid Dynamics</li><li>Finite Element Methods</li><li>Scientific Software Engineering</li><li>Advanced Topics in Finite Element Analysis</li><li>Multi-Body Dynamics</li><li>Multifield Problems</li><li>Digitization and Data Analytics</li><li>Computer Vision</li><li>Practical Aspects of Simulation</li><li>Introduction to Computational Aerodynamics</li></ul>
           </div>
         </article>
-        <article class="entry">
-          <p class="entry-meta">Aug 2021 – Jul 2025</p>
-          <div>
-            <h3 class="entry-title">B.E. in Mechanical Engineering</h3>
+        <article class="deg deg-be has-logo">
+          <a class="deg-spine" href="https://www.thapar.edu/" target="_blank" rel="noopener"><picture class="on-dark">
+            <source media="(max-width: 900px)" srcset="assets/logos/thapar-logo.png" />
+            <img src="assets/logos/thapar-logo-vertical.png" alt="Thapar Institute of Engineering &amp; Technology, Patiala logo" loading="lazy" />
+          </picture><picture class="on-light">
+            <source media="(max-width: 900px)" srcset="assets/logos/thapar-logo-light.png" />
+            <img src="assets/logos/thapar-logo-vertical-light.png" alt="Thapar Institute of Engineering &amp; Technology, Patiala logo" loading="lazy" />
+          </picture></a>
+          <div class="deg-info">
+            <div class="deg-top"><span class="deg-badge mono">B.E.</span><span class="deg-dates mono">Aug 2021 – Jul 2025</span></div>
+            <h3 class="deg-title"><span class="deg-name">Bachelor of Engineering,</span> Mechanical Engineering</h3>
             <p class="entry-org"><a href="https://www.thapar.edu/" target="_blank" rel="noopener">Thapar Institute of Engineering &amp; Technology, Patiala</a></p>
-            <p class="entry-note"><span class="big-num">9.00</span> / 10 CGPA · Top 10% of department · 2× Dean’s Merit List</p>
+            <p class="deg-note"><span class="big-num">9.00</span> / 10 CGPA · overall 90%</p>
+            <ul class="deg-hl"><li>Top 10% of department</li><li>2× Dean’s Merit List</li><li>Two Merit Scholarships</li><li>Capstone: Semi-autonomous water-cleaning robot</li></ul>
+          </div>
+          <div class="deg-courses">
+            <p class="deg-sub mono">Coursework <span>34</span></p>
+            <ul class="deg-chips"><li>Artificial Intelligence</li><li>Advanced Calculus</li><li>Linear Algebra</li><li>Complex Analysis</li><li>Differential Equations</li><li>Fourier Transform</li><li>Laplace Transform</li><li>Manufacturing</li><li>Strength of Materials</li><li>Theory of Machines</li><li>Fluid Mechanics</li><li>Optimization Methods</li><li>Numerical Analysis</li><li>Material Science</li><li>Mechatronic Systems</li><li>Computer-Aided Design &amp; Analysis</li><li>Thermodynamics</li><li>Industrial Engineering</li><li>Automobile Engineering</li><li>Vehicle Dynamics</li><li>Machine Design</li><li>Graph Theory</li><li>Fluid Machines</li><li>Heat Transfer</li><li>Dynamics &amp; Vibrations</li><li>Internet of Things</li><li>Machine Learning</li><li>Operations Management</li><li>Deep Learning</li><li>Computer Vision</li><li>Julia for Machine Learning</li><li>AI for Science and Engineering</li><li>LLM Engineering</li><li>Introduction to Software Engineering</li></ul>
           </div>
         </article>
         </div>
@@ -74,66 +102,25 @@
     </section>
 
     <section class="section wrap ">
-      <h2 class="section-label">Academic</h2>
-      <div class="section-body">
-        <ul class="list">
-          <li>B.E. Mechanical Engineering, CGPA 9.00/10, overall 90%</li>
-          <li>Top 10% of department; 2× Dean’s Merit List; two Merit Scholarships</li>
-          <li>Final-year capstone: a semi-autonomous water-cleaning robot</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section wrap ">
       <h2 class="section-label">Extracurricular</h2>
       <div class="section-body">
-        <ul class="list">
-          <li>Air Wing Cadet, National Cadet Corps (NCC), Nov 2022 to Oct 2023</li>
-          <li>Society of Mechanical and Industrial Engineers (SOMIE): organised technical workshops and seminars, Feb 2022 to Mar 2024</li>
-          <li>Mechatronics and Robotics Society (MARS): robotics projects, workshops and events, Nov 2022 to Mar 2024</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section wrap ">
-      <h2 class="section-label">B.E. coursework</h2>
-      <div class="section-body">
-        <ul class="columns">
-          <li>Artificial Intelligence</li>
-          <li>Advanced Calculus</li>
-          <li>Linear Algebra</li>
-          <li>Complex Analysis</li>
-          <li>Differential Equations</li>
-          <li>Fourier Transform</li>
-          <li>Laplace Transform</li>
-          <li>Manufacturing</li>
-          <li>Strength of Materials</li>
-          <li>Theory of Machines</li>
-          <li>Fluid Mechanics</li>
-          <li>Optimization Methods</li>
-          <li>Numerical Analysis</li>
-          <li>Material Science</li>
-          <li>Mechatronic Systems</li>
-          <li>Computer-Aided Design &amp; Analysis</li>
-          <li>Thermodynamics</li>
-          <li>Industrial Engineering</li>
-          <li>Automobile Engineering</li>
-          <li>Vehicle Dynamics</li>
-          <li>Machine Design</li>
-          <li>Graph Theory</li>
-          <li>Fluid Machines</li>
-          <li>Heat Transfer</li>
-          <li>Dynamics &amp; Vibrations</li>
-          <li>Internet of Things</li>
-          <li>Machine Learning</li>
-          <li>Operations Management</li>
-          <li>Deep Learning</li>
-          <li>Computer Vision</li>
-          <li>Julia for Machine Learning</li>
-          <li>AI for Science and Engineering</li>
-          <li>LLM Engineering</li>
-          <li>Introduction to Software Engineering</li>
-        </ul>
+        <div class="cards extra-cards">
+          <article class="card">
+            <p class="card-num">Nov 2022 – Oct 2023</p>
+            <h3 class="card-title">Air Wing Cadet</h3>
+            <p class="extra-org">National Cadet Corps (NCC)</p>
+          </article>
+          <article class="card">
+            <p class="card-num">Feb 2022 – Mar 2024</p>
+            <h3 class="card-title">SOMIE</h3>
+            <p class="extra-org">Society of Mechanical and Industrial Engineers</p><p>Organised technical workshops and seminars.</p>
+          </article>
+          <article class="card">
+            <p class="card-num">Nov 2022 – Mar 2024</p>
+            <h3 class="card-title">MARS</h3>
+            <p class="extra-org">Mechatronics and Robotics Society</p><p>Robotics projects, workshops and events.</p>
+          </article>
+        </div>
       </div>
     </section>
   </main>
@@ -144,7 +131,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Vishal Singh · Every simulation on this site runs live in your browser.</p>
+      <p>© 2026 Vishal Singh</p>
       <ul class="social">
         <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
