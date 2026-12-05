@@ -4,123 +4,185 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vishal Singh — ML & Scientific Computing</title>
+  <title>Vishal Singh · Scientific Machine Learning</title>
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, physics-informed neural networks, neural operators and LLM agents for healthcare. Every page has a live experiment." />
+  <meta name="theme-color" content="#0b0c10" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body data-page="hero">
+<body class="page-home">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- HAMBURGER (mobile) -->
-  <button class="hbg" id="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
-  <div class="ovl" id="ovl"></div>
-
-  <!-- ═══════════ SIDEBAR ═══════════ -->
-  <aside class="sidebar" id="sidebar">
-    <div class="sb-hd">
-      <a class="sb-mark" href="index.html">PORTFOLIO</a>
-      <a class="sb-name" href="index.html">VISHAL<span>SINGH</span></a>
-      <div class="sb-role">ML & SCIENTIFIC COMPUTING</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="certifications.html">Credentials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
-    <nav class="sb-nav">
-      <div class="nav-section">— Navigation</div>
-      <a class="nav-item active" href="index.html" aria-current="page"><span class="ni-num">01</span><i
-          class="ni-icon fas fa-circle-dot"></i>Home</a>
-      <a class="nav-item" href="about.html"><span class="ni-num">02</span><i class="ni-icon fas fa-user"></i>About
-      </a>
-      <a class="nav-item" href="education.html"><span class="ni-num">03</span><i
-          class="ni-icon fas fa-graduation-cap"></i>Education</a>
-      <a class="nav-item" href="experience.html"><span class="ni-num">04</span><i
-          class="ni-icon fas fa-briefcase"></i>Experience</a>
-      <a class="nav-item" href="research.html"><span class="ni-num">05</span><i
-          class="ni-icon fas fa-flask"></i>Research</a>
-      <a class="nav-item" href="projects.html"><span class="ni-num">06</span><i
-          class="ni-icon fas fa-cube"></i>Projects</a>
-      <a class="nav-item" href="achievements.html"><span class="ni-num">07</span><i
-          class="ni-icon fas fa-trophy"></i>Achievements</a>
-      <a class="nav-item" href="certifications.html"><span class="ni-num">08</span><i
-          class="ni-icon fas fa-certificate"></i>Credentials</a>
-      <a class="nav-item" href="contact.html"><span class="ni-num">09</span><i
-          class="ni-icon fas fa-paper-plane"></i>Contact</a>
-    </nav>
-    <div class="sb-ft">
-      <div class="sb-soc">
-        <a href="https://github.com/vsingh10" class="soc" target="_blank" aria-label="GitHub"><i
-            class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/vishal-singh10/" class="soc" target="_blank" aria-label="LinkedIn"><i
-            class="fab fa-linkedin-in"></i></a>
-        <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&hl=en" class="soc" target="_blank"
-          aria-label="Scholar"><i class="fas fa-graduation-cap"></i></a>
-        <a href="mailto:vishalsinghforcv@email.com" class="soc" aria-label="Email"><i class="fas fa-envelope"></i></a>
-      </div>
-      <div class="sb-status">
-        <div class="sdot"></div>OPEN TO OPPORTUNITIES
-      </div>
-    </div>
-  </aside>
+  </header>
 
-  <!-- ═══════════ STAGE ═══════════ -->
-  <div class="stage">
-    <!-- TOPBAR -->
-    <div class="topbar">
-      <span class="tb-label">// SECTION PROGRESS</span>
-      <div class="tb-track">
-        <div class="tb-fill" id="tb-fill" style="width:11.11%"></div>
-      </div>
-      <span class="tb-pct" id="tb-pct">01 / 09</span>
-    </div>
+  <main id="main">
 
-    <div class="content">
-
-      <!-- ═════ HERO ═════ -->
-      <section class="page active" id="pg-hero">
-        <div class="page-inner">
-          <div class="hero-grid">
-            <div>
-              <div class="h-status fade f1">SYSTEM ONLINE · OPEN TO ROLES</div>
-              <div class="h-name-row fade f2">
-                <h1 class="h-name">Vishal<br><span class="cy-stroke">Singh</span></h1>
-                <div class="h-avatar-wrap">
-                  <img class="h-avatar" src="assets/IMG20250217211847.jpg" alt="Vishal Singh">
-                </div>
-              </div>
-              <p class="h-role fade f3" id="typedRole"></p>
-              <p class="h-desc fade f5">I work at the intersection of machine learning and computational science,
-                building physics-informed models, neural operators, and LLM-based systems to model and optimize complex
-                phenomena across healthcare, engineering, and intelligent systems, bridging research and real-world
-                deployment.</p>
-              <div class="h-btns fade f6">
-                <a href="assets/Vishal_Resume.pdf" class="btn solid" download><i class="fas fa-arrow-down"></i>Download
-                  CV</a>
-                <a class="btn ghost" href="research.html"><i class="fas fa-flask"></i>Research</a>
-                <a class="btn ghost" href="projects.html"><i class="fas fa-cube"></i>See Projects</a>
-              </div>
-            </div>
-            <div style="width: 100%; display: flex; flex-direction: column;">
-              <div class="h-illus fade f3" id="illus-hero">
-                <div class="h-meta tc">Code is our instrument --- reality, the dataset</div>
-                <div class="h-meta bl">f : ℝⁿ → ℝᵐ</div>
-                <div class="h-meta br">FORWARD PASS</div>
-              </div>
-              <p class="fade f4"
-                style="font-style: italic; color: var(--cy); font-weight: 500; margin-top: 2rem; text-align: center;">
-                "Decisions Determine Destiny"
-              </p>
-            </div>
+    <section class="hero" data-demo="auxnet">
+      <canvas class="hero-canvas" role="img" aria-label="Interactive art: waves of stretch spread through an auxetic lattice, opening its cells, while its joints fire like neurons. Move the cursor to open the cells; click to send a wave."></canvas>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="kicker">Scientific Machine Learning · Computational Mechanics</p>
+          <h1 class="hero-name">Vishal <em>Singh</em></h1>
+          <p class="lede">I build machine learning that respects physics: physics-informed networks and neural
+            operators for mechanics and metamaterial design, and AI agents that make healthcare data more reliable.</p>
+          <div class="actions">
+            <a href="assets/Vishal_Resume.pdf" class="btn" download>Download CV</a>
+            <a href="research.html" class="btn btn-ghost">Research</a>
+            <span class="actions-sep" aria-hidden="true"></span>
+            <a href="https://github.com/vsingh10" target="_blank" rel="noopener" class="btn-icon" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener" class="btn-icon" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&amp;hl=en" target="_blank" rel="noopener" class="btn-icon" aria-label="Google Scholar" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
+            <a href="mailto:vishal.singh@mailbox.tu-dresden.de" class="btn-icon" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
           </div>
+          <ul class="hero-now mono" aria-label="Currently">
+            <li>M.Sc. Computational Modeling · TU Dresden</li>
+            <li>SciML Intern · IISc &amp; IIITDM Kancheepuram</li>
+            <li>Dresden, Germany</li>
+          </ul>
         </div>
-      </section>
+        <figure class="hero-portrait">
+          <img src="assets/portrait-960.jpg" srcset="assets/portrait-960.jpg 960w, assets/portrait-1600.jpg 1600w" sizes="(max-width: 900px) 92vw, 30rem" width="1600" height="1200" alt="Vishal Singh in front of the Louvre pyramid at night" />
+          <figcaption>“Decisions determine destiny.”</figcaption>
+        </figure>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll down to About">
+        <span class="sc-label mono">Scroll</span>
+        <svg class="sc-arrow" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
 
-    </div><!-- /content -->
-  </div><!-- /stage -->
 
-  <script src="illustrations.js?v=2"></script>
+    <header class="page-head wrap about-head" id="about">
+      <div class="ph-text">
+        <p class="kicker"><span class="mono">§02</span> About</p>
+        <h2 class="ph-title">A mechanical engineer turned <em>ML researcher.</em></h2>
+        <p class="lede">I started with continuum mechanics and ended up training neural networks to solve PDEs. The bridge between physics and data is where I’m most at home.</p>
+      </div>
+    </header>
+
+    <section class="section wrap about-split">
+      <div class="about-col">
+        <h2 class="section-label">Background</h2>
+        <div class="section-body">
+        <p class="prose-lg">B.E. in Mechanical Engineering from <a href="https://www.thapar.edu/" target="_blank" rel="noopener">Thapar Institute of
+          Engineering and Technology</a> (CGPA 9.00/10, top 10%), now an M.Sc. student in Computational Modeling and
+          Simulation at <a href="https://tu-dresden.de/" target="_blank" rel="noopener">TU Dresden</a>, with part-time SciML research at IISc’s NMCAD
+          Lab and IIITDM’s AIMS Lab. Before Dresden I spent a year as a Junior Data Scientist building LLM agents for
+          healthcare in the SBX group. I’m equally at home pushing a paper through review or shipping an agent to production.</p>
+        </div>
+      </div>
+      <div class="about-col">
+        <h2 class="section-label">Tech stack</h2>
+        <div class="section-body">
+        <dl class="deflist">
+          <div><dt>Languages</dt><dd>Python, Julia, MATLAB, LaTeX, SQL</dd></div>
+          <div><dt>LLM tools &amp; frameworks</dt><dd>LangChain, DSPy, Unsloth, Hugging Face, Phoenix Arize, MLflow, Langfuse</dd></div>
+          <div><dt>Frameworks</dt><dd>PyTorch, TensorFlow, Keras, OpenCV, Streamlit</dd></div>
+          <div><dt>Libraries</dt><dd>Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, PySINDy</dd></div>
+          <div><dt>Developer tools</dt><dd>Git, VS Code, Google Colab, Jupyter Notebook, Docker</dd></div>
+          <div><dt>Software</dt><dd>Power BI, Microsoft Excel, Creo Parametric, Ansys, AutoCAD</dd></div>
+        </dl>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap about-interests">
+        <h2 class="section-label">Research interests</h2>
+        <div class="section-body">
+        <ol class="interest-list">
+          <li><span class="il-num mono">01</span><span class="il-title">Physics-informed and data-driven surrogates</span></li>
+          <li><span class="il-num mono">02</span><span class="il-title">Generative models for materials and structural design</span></li>
+          <li><span class="il-num mono">03</span><span class="il-title">LLMs and agents for science and engineering</span></li>
+          <li><span class="il-num mono">04</span><span class="il-title">Scientific machine learning</span></li>
+        </ol>
+        </div>
+    </section>
+
+    <aside class="news-float" aria-label="Recent news">
+      <button type="button" class="nf-pill" aria-expanded="true" aria-controls="nf-card">
+        <span class="nf-live" aria-hidden="true"></span>News <span class="nf-count mono">5</span>
+      </button>
+      <div class="nf-card" id="nf-card">
+        <div class="nf-head">
+          <p class="nf-label mono"><span class="nf-live" aria-hidden="true"></span>Recent news</p>
+          <button type="button" class="nf-min" aria-label="Minimise news">&minus;</button>
+        </div>
+        <ol class="nf-list">
+        <li class="nf-item">
+          <p class="nf-date mono">Oct 2026</p>
+          <h3 class="nf-title">Started an M.Sc. at TU Dresden</h3>
+          <p class="nf-text">Computational Modeling and Simulation (Computational Engineering track) at Technische Universität Dresden, Germany.</p>
+        </li>
+        <li class="nf-item" hidden>
+          <p class="nf-date mono">2026</p>
+          <h3 class="nf-title">Patent published</h3>
+          <p class="nf-text">System and Method for Controlling Artificial Intelligence Agents in Edge Devices Using Run Allowance Counter. Application No. 202641030691, published in Journal No. 13/2026.</p>
+        </li>
+        <li class="nf-item" hidden>
+          <p class="nf-date mono">Jan 2026</p>
+          <h3 class="nf-title">Two papers at I4AM, IISc Bengaluru</h3>
+          <p class="nf-text">Presented work on AI-based design of optimal auxetic metamaterials and on piezoelectric auxetic energy harvesters, both to be published by Springer Nature as book chapters.</p>
+        </li>
+        <li class="nf-item" hidden>
+          <p class="nf-date mono">Jan 2026</p>
+          <h3 class="nf-title">IOCL Meritorious Academic Performance Award</h3>
+          <p class="nf-text">Awarded by Indian Oil Corporation Limited for outstanding performance in B.E. Mechanical Engineering.</p>
+        </li>
+        <li class="nf-item" hidden>
+          <p class="nf-date mono">Nov 2025</p>
+          <h3 class="nf-title">Preprint: Neural Optimization Machine</h3>
+          <p class="nf-text">Neural Optimization Machine for Analytical Function Optimization, applied to auxetic metamaterial design, now on Research Square.</p>
+        </li>
+        </ol>
+        <div class="nf-foot">
+          <button type="button" class="nf-prev" aria-label="Previous news item">&larr;</button>
+          <div class="nf-dots"><button type="button" class="nf-dot" aria-label="News item 1" aria-current="true"></button><button type="button" class="nf-dot" aria-label="News item 2"></button><button type="button" class="nf-dot" aria-label="News item 3"></button><button type="button" class="nf-dot" aria-label="News item 4"></button><button type="button" class="nf-dot" aria-label="News item 5"></button></div>
+          <button type="button" class="nf-next" aria-label="Next news item">&rarr;</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <nav class="wrap next-page" aria-label="Next page">
+    <a href="education.html"><span class="kicker">Next</span><span class="next-title">Education <span aria-hidden="true">→</span></span></a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Vishal Singh · Every simulation on this site runs live in your browser.</p>
+      <ul class="social">
+        <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Scholar</a></li>
+        <li><a href="mailto:vishal.singh@mailbox.tu-dresden.de"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
   <script src="main.js"></script>
+  <script src="js/auxnet.js"></script>
 </body>
 
 </html>

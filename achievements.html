@@ -4,147 +4,113 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Achievements · Vishal Singh — ML & Scientific Computing</title>
+  <title>Achievements · Vishal Singh · Scientific Machine Learning</title>
+  <meta name="description" content="Vishal Singh, M.Sc. student in Computational Modeling and Simulation at TU Dresden. Scientific machine learning, physics-informed neural networks, neural operators and LLM agents for healthcare. Every page has a live experiment." />
+  <meta name="theme-color" content="#0b0c10" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body data-page="achievements">
+<body class="page-achievements has-backdrop">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="backdrop" data-demo="lorenz" data-no="Fig. 7" data-title="Lorenz attractor: five paths, 10⁻⁶ apart" data-hint="move to change the viewing angle" aria-hidden="true"><canvas></canvas></div>
+  <div class="backdrop-scrim" aria-hidden="true"></div>
 
-  <!-- HAMBURGER (mobile) -->
-  <button class="hbg" id="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
-  <div class="ovl" id="ovl"></div>
-
-  <!-- ═══════════ SIDEBAR ═══════════ -->
-  <aside class="sidebar" id="sidebar">
-    <div class="sb-hd">
-      <a class="sb-mark" href="index.html">PORTFOLIO</a>
-      <a class="sb-name" href="index.html">VISHAL<span>SINGH</span></a>
-      <div class="sb-role">ML & SCIENTIFIC COMPUTING</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∂</span>Vishal Singh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html" aria-current="page">Achievements</a>
+        <a href="certifications.html">Credentials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
-    <nav class="sb-nav">
-      <div class="nav-section">— Navigation</div>
-      <a class="nav-item" href="index.html"><span class="ni-num">01</span><i
-          class="ni-icon fas fa-circle-dot"></i>Home</a>
-      <a class="nav-item" href="about.html"><span class="ni-num">02</span><i class="ni-icon fas fa-user"></i>About
-      </a>
-      <a class="nav-item" href="education.html"><span class="ni-num">03</span><i
-          class="ni-icon fas fa-graduation-cap"></i>Education</a>
-      <a class="nav-item" href="experience.html"><span class="ni-num">04</span><i
-          class="ni-icon fas fa-briefcase"></i>Experience</a>
-      <a class="nav-item" href="research.html"><span class="ni-num">05</span><i
-          class="ni-icon fas fa-flask"></i>Research</a>
-      <a class="nav-item" href="projects.html"><span class="ni-num">06</span><i
-          class="ni-icon fas fa-cube"></i>Projects</a>
-      <a class="nav-item active" href="achievements.html" aria-current="page"><span class="ni-num">07</span><i
-          class="ni-icon fas fa-trophy"></i>Achievements</a>
-      <a class="nav-item" href="certifications.html"><span class="ni-num">08</span><i
-          class="ni-icon fas fa-certificate"></i>Credentials</a>
-      <a class="nav-item" href="contact.html"><span class="ni-num">09</span><i
-          class="ni-icon fas fa-paper-plane"></i>Contact</a>
-    </nav>
-    <div class="sb-ft">
-      <div class="sb-soc">
-        <a href="https://github.com/vsingh10" class="soc" target="_blank" aria-label="GitHub"><i
-            class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/vishal-singh10/" class="soc" target="_blank" aria-label="LinkedIn"><i
-            class="fab fa-linkedin-in"></i></a>
-        <a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&hl=en" class="soc" target="_blank"
-          aria-label="Scholar"><i class="fas fa-graduation-cap"></i></a>
-        <a href="mailto:vishalsinghforcv@email.com" class="soc" aria-label="Email"><i class="fas fa-envelope"></i></a>
+  </header>
+
+  <main id="main">
+
+    <header class="page-head wrap">
+      <div class="ph-text">
+        <p class="kicker"><span class="mono">§07</span> Achievements</p>
+        <h1>A handful of <em>well-earned milestones.</em></h1>
+        <p class="lede">Scholarships, fellowships, departmental ranks: markers along the way that keep the work honest.</p>
       </div>
-      <div class="sb-status">
-        <div class="sdot"></div>OPEN TO OPPORTUNITIES
-      </div>
-    </div>
-  </aside>
+    </header>
 
-  <!-- ═══════════ STAGE ═══════════ -->
-  <div class="stage">
-    <!-- TOPBAR -->
-    <div class="topbar">
-      <span class="tb-label">// SECTION PROGRESS</span>
-      <div class="tb-track">
-        <div class="tb-fill" id="tb-fill" style="width:77.78%"></div>
-      </div>
-      <span class="tb-pct" id="tb-pct">07 / 09</span>
-    </div>
-
-    <div class="content">
-
-      <!-- ═════ ACHIEVEMENTS ═════ -->
-      <section class="page active" id="pg-achievements">
-        <div class="page-inner">
-          <header class="pg-head fade f1">
-            <div class="pg-eyebrow">07 / Achievements</div>
-            <h2 class="pg-title">A handful of <em>well-earned milestones.</em></h2>
-            <p class="pg-sub">Scholarships, fellowships, departmental ranks — markers along the way that keep the work
-              honest.</p>
-          </header>
-
-          <div class="split flip fade f2">
-            <div class="illus illus-corners" id="illus-achievements">
-              <span class="ic1"></span><span class="ic2"></span>
-              <div class="illus-meta"><span>CONSTELLATION</span><span>· 10 / 10</span></div>
-            </div>
-            <div class="ach-grid">
-              <div class="ach-card">
-                <div class="ach-icon"><i class="fas fa-award"></i></div>
-                <div>
-                  <h4>Merit Scholarship III · 2023–24</h4>
-                  <p>INR 1,59,000 for top-10% rank in Mechanical Engineering at TIET.</p>
-                </div>
-              </div>
-              <div class="ach-card">
-                <div class="ach-icon"><i class="fas fa-globe"></i></div>
-                <div>
-                  <h4>MITACS Globalink Fellowship</h4>
-                  <p>Fully-funded summer research at École Polytechnique de Montréal, Canada.</p>
-                </div>
-              </div>
-              <div class="ach-card">
-                <div class="ach-icon"><i class="fas fa-award"></i></div>
-                <div>
-                  <h4>Merit Scholarship III · 2022–23</h4>
-                  <p>INR 1,39,000 for top-10% rank in Mechanical Engineering at TIET.</p>
-                </div>
-              </div>
-              <div class="ach-card">
-                <div class="ach-icon"><i class="fas fa-medal"></i></div>
-                <div>
-                  <h4>3rd Rank — Mech Engg · 2022–23</h4>
-                  <p>Department-wide academic excellence certificate plus award.</p>
-                </div>
-              </div>
-              <div class="ach-card">
-                <div class="ach-icon"><i class="fas fa-flask"></i></div>
-                <div>
-                  <h4>Internal R&D Grant</h4>
-                  <p>Funded the early healthcare AI work that became the patent filing.</p>
-                </div>
-              </div>
-              <div class="ach-card">
-                <div class="ach-icon"><i class="fas fa-file-lines"></i></div>
-                <div>
-                  <h4>Multiple Paper Acceptances</h4>
-                  <p>MSML 2025, AICOMAS 2025, I-4AM 2026 — across journals and conferences.</p>
-                </div>
-              </div>
-            </div>
+    <section class="section wrap ">
+      <h2 class="section-label">Honours</h2>
+      <div class="section-body">
+        <div class="entries">
+        <article class="entry">
+          <p class="entry-meta">19 Jan 2026</p>
+          <div>
+            <h3 class="entry-title">Meritorious Academic Performance Award</h3>
+            <p>Indian Oil Corporation Limited (IOCL), for outstanding performance in B.E. Mechanical Engineering (overall 90%, CGPA 9.00); INR 6,000.</p>
           </div>
+        </article>
+        <article class="entry">
+          <p class="entry-meta">19 Jun 2025</p>
+          <div>
+            <h3 class="entry-title">Merit Scholarship III · 2024–25</h3>
+            <p>Thapar Institute: INR 1,51,000 for ranking in the top 10% of the Mechanical Engineering department.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-meta">20 Jun 2024</p>
+          <div>
+            <h3 class="entry-title">Merit Scholarship III · 2023–24</h3>
+            <p>Thapar Institute: INR 1,39,000 for ranking in the top 10% of the Mechanical Engineering department.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-meta">14 Dec 2023</p>
+          <div>
+            <h3 class="entry-title">3rd Rank, Mechanical Engineering · 2022–23</h3>
+            <p>Thapar Institute: recognised for academic excellence; certificate and INR 2,000.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-meta">15 Nov 2023</p>
+          <div>
+            <h3 class="entry-title">MITACS Globalink Research Fellowship</h3>
+            <p>MITACS, Canada: fully funded research internship at École Polytechnique de Montréal (June–August 2024); grant valued at CAD 9,000.</p>
+          </div>
+        </article>
         </div>
-      </section>
+      </div>
+    </section>
+  </main>
 
-    </div><!-- /content -->
-  </div><!-- /stage -->
+  <nav class="wrap next-page" aria-label="Next page">
+    <a href="certifications.html"><span class="kicker">Next</span><span class="next-title">Credentials <span aria-hidden="true">→</span></span></a>
+  </nav>
 
-  <script src="illustrations.js?v=2"></script>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Vishal Singh · Every simulation on this site runs live in your browser.</p>
+      <ul class="social">
+        <li><a href="https://github.com/vsingh10" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vishal-singh10/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=NOD9Y0UAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Scholar</a></li>
+        <li><a href="mailto:vishal.singh@mailbox.tu-dresden.de"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
   <script src="main.js"></script>
+  <script src="js/lorenz.js"></script>
 </body>
 
 </html>
