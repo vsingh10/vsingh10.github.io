@@ -2279,3 +2279,15 @@ html.theme-switching *::after {
   pointer-events: none;
   z-index: 1;
 }
+
+/* Site version beside the copyright line */
+.site-version {
+  margin-left: .5em;
+  padding: .1em .5em;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: .78em;
+  color: var(--muted);
+  letter-spacing: .02em;
+}

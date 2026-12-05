@@ -7,6 +7,7 @@ Edit text here, not in the generated .html files. (GitHub Pages ignores folders 
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+VERSION = 'v3.0.0'  # shown in the footer; keep in step with the git tag
 
 NAV = [  # key, file, label, title-suffix, demo scripts
     ('home', 'index.html', 'Home', None, ['auxnet']),
@@ -114,7 +115,7 @@ def page(key, body):
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Vishal Singh</p>
+      <p>© 2026 Vishal Singh <span class="site-version">{VERSION}</span></p>
       <ul class="social">
         <li><a href="{GITHUB}" {EXT}><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
         <li><a href="{LINKEDIN}" {EXT}><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
