@@ -253,8 +253,10 @@ h2 em {
   height: 1.9rem;
   border-radius: 50%;
   border: 1px solid var(--line-2);
-  font-style: italic;
-  font-size: 1.15rem;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: 1;
   color: var(--amber);
   transition: transform .6s cubic-bezier(.2, .7, .2, 1), border-color .3s;
 }
