@@ -555,7 +555,7 @@ research = head(5, 'Research', 'Papers, patents and <em>book chapters.</em>',
     ])) \
     + section('Book chapter', pubs([
         ('PINN Framework for Advection-Diffusion Models', f'Rani, P., Dhawan, S., {ME}',
-         '<em>Strategic Approaches to Problem Solving in Science and Engineering</em>, CRC Press, pp. 146–161', 'Published', None),
+         '<em>Strategic Approaches to Problem Solving in Science and Engineering</em>, CRC Press, pp. 146–161', 'Published', 'https://doi.org/10.1201/9781003521389-12'),
     ])) \
     + section('Conference papers', pubs([
         ('An Artificial Intelligence-Based Design Framework of Optimal Auxetic Metamaterial Structures', ME,

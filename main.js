@@ -352,13 +352,30 @@ const Lab = (() => {
 
 window.addEventListener('DOMContentLoaded', Lab.init);
 
-// hero scroll cue: hide it once the visitor has started scrolling
+// scroll cue: the home hero carries its own; every other page whose content runs past the
+// screen gets a fixed one at the bottom. Either fades once the visitor has started scrolling.
 (() => {
-  const cue = document.querySelector('.scroll-cue');
-  if (!cue) return;
-  const set = () => document.body.classList.toggle('scrolled', window.scrollY > 40);
+  let cue = document.querySelector('.scroll-cue');
+  const own = !cue;
+  if (own) {
+    cue = document.createElement('button');
+    cue.type = 'button';
+    cue.className = 'scroll-cue scroll-cue-page';
+    cue.setAttribute('aria-label', 'Scroll down for more');
+    cue.innerHTML = '<span class="sc-label mono">Scroll</span>'
+      + '<svg class="sc-arrow" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    cue.addEventListener('click', () => scrollBy({ top: innerHeight * 0.8, behavior: 'smooth' }));
+    document.body.appendChild(cue);
+  }
+  const set = () => {
+    document.body.classList.toggle('scrolled', scrollY > 40);
+    // a page that fits on one screen (or nearly) needs no hint
+    if (own) cue.classList.toggle('none', document.documentElement.scrollHeight - innerHeight < 120);
+  };
   set();
-  window.addEventListener('scroll', set, { passive: true });
+  addEventListener('scroll', set, { passive: true });
+  addEventListener('resize', set);
+  addEventListener('load', set);
 })();
 
 // scroll progress line in the header
