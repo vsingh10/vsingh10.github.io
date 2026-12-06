@@ -1828,7 +1828,6 @@ main h4,
   color: var(--ink-2);
   text-decoration: none;
   transition: color .2s, opacity .4s;
-  animation: sc-in .8s 1.2s both;
 }
 
 .scroll-cue:hover,
@@ -1851,18 +1850,29 @@ main h4,
   pointer-events: none;
 }
 
+/* inner pages: the same cue, pinned to the bottom of the screen on a soft pill */
+.scroll-cue-page {
+  position: fixed;
+  z-index: 30;
+  padding: .55rem .9rem .45rem;
+  font: inherit;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  background: rgba(var(--panel-rgb), .82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  cursor: pointer;
+}
+
+.scroll-cue-page.none { display: none; }
+
 @keyframes sc-bob {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(6px); }
 }
 
-@keyframes sc-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .sc-arrow, .scroll-cue { animation: none; }
+  .sc-arrow { animation: none; }
 }
 
 /* stacked hero (tablets and phones): leave room under the chips for the scroll cue */
