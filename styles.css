@@ -1915,8 +1915,18 @@ main h4,
   max-width: 40rem;
 }
 
+/* shrink the list to its content and centre the whole block,
+   so labels and values sit together in the middle */
+.page-contact .deflist {
+  grid-template-columns: auto auto;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
 .page-contact .deflist>div {
-  grid-template-columns: 1fr 1fr;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
   gap: 2rem;
 }
 
@@ -1926,6 +1936,13 @@ main h4,
 
 .page-contact .deflist dd {
   text-align: left;
+}
+
+@media (max-width: 600px) {
+  .page-contact .deflist { grid-template-columns: 1fr; width: 100%; }
+  .page-contact .deflist>div { gap: .35rem; }
+  .page-contact .deflist dt,
+  .page-contact .deflist dd { text-align: center; }
 }
 
 .page-contact .section-body:has(.email) {
