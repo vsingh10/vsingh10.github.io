@@ -233,7 +233,7 @@ home = f'''
           <ul class="hero-now mono" aria-label="Currently">
             <li class="is-active">M.Sc. Computational Modeling and Simulation at TU Dresden</li>
             <li class="is-active">SciML researcher at AIMS Lab, IIITDM</li>
-            <li>Based in Dresden, Germany</li>
+            <li class="is-active">Based in Dresden, Germany</li>
           </ul>
         </div>
         <figure class="hero-portrait">
@@ -262,7 +262,7 @@ interests = [
 ]
 
 stack = [
-    ('Languages', 'Python, Julia, MATLAB, LaTeX, SQL'),
+    ('Languages', 'Python, C++, Julia, MATLAB, LaTeX, SQL'),
     ('LLM tools &amp; frameworks', 'LangChain, DSPy, Unsloth, Hugging Face, Phoenix Arize, MLflow, Langfuse'),
     ('Frameworks', 'PyTorch, TensorFlow, Keras, OpenCV, Streamlit'),
     ('Libraries', 'Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, PySINDy'),
@@ -285,7 +285,8 @@ about = f'''
         <div class="section-body">
         <p class="prose-lg">Currently an <strong>M.Sc. student in Computational Modeling and Simulation at
           <a href="https://tu-dresden.de/" {EXT}>TU Dresden</a></strong> and a <strong>part-time SciML researcher at
-          IIITDM Kancheepuram’s AIMS Lab</strong>, working where physics meets machine learning: scientific ML models,
+          <a href="https://aims-research-lab.github.io/" target="_blank" rel="noopener">AIMS Lab, IIITDM Kancheepuram</a></strong>
+          under the guidance of <a href="https://www.iiitdm.ac.in/people/faculty/rajnish.mallick@iiitdm.ac.in" target="_blank" rel="noopener">Dr. Rajnish Mallick</a>, working where physics meets machine learning: scientific ML models,
           LLMs and AI agents for science and engineering. The path here runs through a B.E. in Mechanical Engineering at
           <a href="https://www.thapar.edu/" {EXT}>Thapar Institute of Engineering and Technology</a> (CGPA 9.00/10,
           top 10%) and a year shipping LLM agents for healthcare in production. That mix is the edge: writing down the
