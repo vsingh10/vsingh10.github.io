@@ -284,7 +284,7 @@ about = f'''
         <h2 class="section-label">Background</h2>
         <div class="section-body">
         <p class="prose-lg">Currently an <strong>M.Sc. student in Computational Modeling and Simulation at
-          <a href="https://tu-dresden.de/" {EXT}>TU Dresden</a></strong> and a <strong>part-time SciML researcher at
+          <a href="https://tu-dresden.de/" {EXT}>TU Dresden</a></strong> and an <strong>Honorary Research Fellow at
           <a href="https://aims-research-lab.github.io/" target="_blank" rel="noopener">AIMS Lab, IIITDM Kancheepuram</a></strong>
           under the guidance of <a href="https://www.iiitdm.ac.in/people/faculty/rajnish.mallick@iiitdm.ac.in" target="_blank" rel="noopener">Dr. Rajnish Mallick</a>, working where physics meets machine learning: scientific ML models,
           LLMs and AI agents for science and engineering. The path here runs through a B.E. in Mechanical Engineering at
